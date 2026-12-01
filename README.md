@@ -27,11 +27,14 @@ Al final podrás decidir entre entregarlo a juicio o cumplir tu venganza.
 
 ## Linajes
 
-| Linaje | Característica |
+
+| **Linaje** | **Característica** |
 |---|---|
-| Aracne | Puede utilizar un hilo de anclaje para impulsarse hacia una pared. |
-| Humano | Puede cambiar una de las tres cartas de mejora una vez por partida. |
-| Elfo | Puede recuperar la esquiva al realizar una esquiva de último instante. |
+| [Aracne](<documents/Cartas de Razas — Exile Prototype.pdf>) | Puede utilizar un hilo de anclaje para impulsarse hacia una pared. |
+| [Humano](<documents/Cartas de Razas — Exile Prototype.pdf>) | Puede cambiar una de las tres cartas de mejora una vez por partida. |
+| [Elfo](<documents/Cartas de Razas — Exile Prototype.pdf>) | Puede recuperar la esquiva al realizar una esquiva de último instante. |
+
+[Consultar cartas completas de los linajes](<documents/Cartas de Razas — Exile Prototype.pdf>)
 
 ## Controles
 
