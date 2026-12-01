@@ -1,0 +1,15 @@
+res://actors/exile.gd
+res://actors/silk.gd
+res://actors/watchman.gd
+res://rooms/lower_gate.gd
+res://ui/combat_hud.gd
+res://actors/spider_knight.tscn
+res://rooms/cut_stone.gdshader
+res://rooms/market_3d.tscn
+res://rooms/room_cinematics.gd
+res://actors/knight_surface.gdshader
+res://actors/watch_knight.tscn
+res://ui/front_end.gd
+res://actors/lineages.gd
+res://rooms/battle_plane.gd
+res://actors/enemy_shot.gd
