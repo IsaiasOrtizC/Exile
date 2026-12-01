@@ -1,0 +1,371 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Ma6e0d30_28"]
+albedo_color = Color(0.38133, 0.7454, 0.65141, 1)
+roughness = 0.83
+emission_enabled = true
+emission = Color(0.38133, 0.7454, 0.65141, 1)
+emission_energy_multiplier = 0.28
+
+[sub_resource type="CylinderMesh" id="G1"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.36538
+bottom_radius = 0.5
+material = SubResource("Ma6e0d30_28")
+
+[sub_resource type="StandardMaterial3D" id="Ma6e0d30_3"]
+albedo_color = Color(0.38133, 0.7454, 0.65141, 1)
+roughness = 0.83
+emission_enabled = true
+emission = Color(0.38133, 0.7454, 0.65141, 1)
+emission_energy_multiplier = 0.3
+
+[sub_resource type="CylinderMesh" id="G3"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Ma6e0d30_3")
+
+[node name="SilkSnare" type="Node3D"]
+
+
+[node name="Thread" type="MeshInstance3D" parent="."]
+position = Vector3(0.585, 0.0525, 0)
+rotation = Vector3(1.55798, 1.5708, 0)
+scale = Vector3(0.052, 1.1701, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral" type="MeshInstance3D" parent="."]
+position = Vector3(0.36076, 0.0535, 0.0839)
+rotation = Vector3(1.63011, -0.43753, 0)
+scale = Vector3(0.044, 0.18558, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral2" type="MeshInstance3D" parent="."]
+position = Vector3(0.30218, 0.0535, 0.26209)
+rotation = Vector3(1.51372, -0.20224, 0)
+scale = Vector3(0.044, 0.19282, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral3" type="MeshInstance3D" parent="."]
+position = Vector3(0.63132, 0.0535, 0.14682)
+rotation = Vector3(1.60471, -0.43753, 0)
+scale = Vector3(0.044, 0.32437, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral4" type="MeshInstance3D" parent="."]
+position = Vector3(0.52881, 0.0535, 0.45866)
+rotation = Vector3(1.53816, -0.20224, 0)
+scale = Vector3(0.044, 0.33707, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral5" type="MeshInstance3D" parent="."]
+position = Vector3(0.90189, 0.0535, 0.20975)
+rotation = Vector3(1.59454, -0.43753, 0)
+scale = Vector3(0.044, 0.46325, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral6" type="MeshInstance3D" parent="."]
+position = Vector3(0.75544, 0.0535, 0.65523)
+rotation = Vector3(1.54794, -0.20224, 0)
+scale = Vector3(0.044, 0.48139, 0.044)
+mesh = SubResource("G3")
+
+[node name="Thread2" type="MeshInstance3D" parent="."]
+position = Vector3(0.41366, 0.0525, 0.51972)
+rotation = Vector3(1.55951, 0.67225, 0)
+scale = Vector3(0.052, 1.32858, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral7" type="MeshInstance3D" parent="."]
+position = Vector3(0.20801, 0.0535, 0.38074)
+rotation = Vector3(1.64057, -1.25609, 0)
+scale = Vector3(0.044, 0.15778, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral8" type="MeshInstance3D" parent="."]
+position = Vector3(0.06659, 0.0535, 0.45455)
+rotation = Vector3(1.50458, -0.93204, 0)
+scale = Vector3(0.044, 0.16624, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral9" type="MeshInstance3D" parent="."]
+position = Vector3(0.36401, 0.0535, 0.6663)
+rotation = Vector3(1.61071, -1.25609, 0)
+scale = Vector3(0.044, 0.27567, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral10" type="MeshInstance3D" parent="."]
+position = Vector3(0.11653, 0.0535, 0.79546)
+rotation = Vector3(1.53292, -0.93204, 0)
+scale = Vector3(0.044, 0.2905, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral11" type="MeshInstance3D" parent="."]
+position = Vector3(0.52002, 0.0535, 0.95186)
+rotation = Vector3(1.59874, -1.25609, 0)
+scale = Vector3(0.044, 0.39365, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral12" type="MeshInstance3D" parent="."]
+position = Vector3(0.16647, 0.0535, 1.13638)
+rotation = Vector3(1.54428, -0.93204, 0)
+scale = Vector3(0.044, 0.41484, 0.044)
+mesh = SubResource("G3")
+
+[node name="Thread3" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.0525, 0.735)
+rotation = Vector3(1.56059, 0, 0)
+scale = Vector3(0.052, 1.47008, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral13" type="MeshInstance3D" parent="."]
+position = Vector3(-0.06659, 0.0535, 0.45455)
+rotation = Vector3(1.63701, -2.20956, 0)
+scale = Vector3(0.044, 0.16624, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral14" type="MeshInstance3D" parent="."]
+position = Vector3(-0.20801, 0.0535, 0.38074)
+rotation = Vector3(1.50102, -1.8855, 0)
+scale = Vector3(0.044, 0.15778, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral15" type="MeshInstance3D" parent="."]
+position = Vector3(-0.11653, 0.0535, 0.79546)
+rotation = Vector3(1.60867, -2.20956, 0)
+scale = Vector3(0.044, 0.2905, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral16" type="MeshInstance3D" parent="."]
+position = Vector3(-0.36401, 0.0535, 0.6663)
+rotation = Vector3(1.53088, -1.8855, 0)
+scale = Vector3(0.044, 0.27567, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral17" type="MeshInstance3D" parent="."]
+position = Vector3(-0.16647, 0.0535, 1.13638)
+rotation = Vector3(1.59732, -2.20956, 0)
+scale = Vector3(0.044, 0.41484, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral18" type="MeshInstance3D" parent="."]
+position = Vector3(-0.52002, 0.0535, 0.95186)
+rotation = Vector3(1.54285, -1.8855, 0)
+scale = Vector3(0.044, 0.39365, 0.044)
+mesh = SubResource("G3")
+
+[node name="Thread4" type="MeshInstance3D" parent="."]
+position = Vector3(-0.41366, 0.0525, 0.51972)
+rotation = Vector3(1.55951, -0.67225, 0)
+scale = Vector3(0.052, 1.32858, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral19" type="MeshInstance3D" parent="."]
+position = Vector3(-0.30218, 0.0535, 0.26209)
+rotation = Vector3(1.62788, -2.93935, 0)
+scale = Vector3(0.044, 0.19282, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral20" type="MeshInstance3D" parent="."]
+position = Vector3(-0.36076, 0.0535, 0.0839)
+rotation = Vector3(1.51149, -2.70407, 0)
+scale = Vector3(0.044, 0.18558, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral21" type="MeshInstance3D" parent="."]
+position = Vector3(-0.52881, 0.0535, 0.45866)
+rotation = Vector3(1.60344, -2.93935, 0)
+scale = Vector3(0.044, 0.33707, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral22" type="MeshInstance3D" parent="."]
+position = Vector3(-0.63132, 0.0535, 0.14682)
+rotation = Vector3(1.53688, -2.70407, 0)
+scale = Vector3(0.044, 0.32437, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral23" type="MeshInstance3D" parent="."]
+position = Vector3(-0.75544, 0.0535, 0.65523)
+rotation = Vector3(1.59365, -2.93935, 0)
+scale = Vector3(0.044, 0.48139, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral24" type="MeshInstance3D" parent="."]
+position = Vector3(-0.90189, 0.0535, 0.20975)
+rotation = Vector3(1.54705, -2.70407, 0)
+scale = Vector3(0.044, 0.46325, 0.044)
+mesh = SubResource("G3")
+
+[node name="Thread5" type="MeshInstance3D" parent="."]
+position = Vector3(-0.585, 0.0525, 0)
+rotation = Vector3(1.55798, -1.5708, 0)
+scale = Vector3(0.052, 1.1701, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral25" type="MeshInstance3D" parent="."]
+position = Vector3(-0.36076, 0.0535, -0.0839)
+rotation = Vector3(1.63011, 2.70407, 0)
+scale = Vector3(0.044, 0.18558, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral26" type="MeshInstance3D" parent="."]
+position = Vector3(-0.30218, 0.0535, -0.26209)
+rotation = Vector3(1.51372, 2.93935, 0)
+scale = Vector3(0.044, 0.19282, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral27" type="MeshInstance3D" parent="."]
+position = Vector3(-0.63132, 0.0535, -0.14682)
+rotation = Vector3(1.60471, 2.70407, 0)
+scale = Vector3(0.044, 0.32437, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral28" type="MeshInstance3D" parent="."]
+position = Vector3(-0.52881, 0.0535, -0.45866)
+rotation = Vector3(1.53816, 2.93935, 0)
+scale = Vector3(0.044, 0.33707, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral29" type="MeshInstance3D" parent="."]
+position = Vector3(-0.90189, 0.0535, -0.20975)
+rotation = Vector3(1.59454, 2.70407, 0)
+scale = Vector3(0.044, 0.46325, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral30" type="MeshInstance3D" parent="."]
+position = Vector3(-0.75544, 0.0535, -0.65523)
+rotation = Vector3(1.54794, 2.93935, 0)
+scale = Vector3(0.044, 0.48139, 0.044)
+mesh = SubResource("G3")
+
+[node name="Thread6" type="MeshInstance3D" parent="."]
+position = Vector3(-0.41366, 0.0525, -0.51972)
+rotation = Vector3(1.55951, -2.46935, 0)
+scale = Vector3(0.052, 1.32858, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral31" type="MeshInstance3D" parent="."]
+position = Vector3(-0.20801, 0.0535, -0.38074)
+rotation = Vector3(1.64057, 1.8855, 0)
+scale = Vector3(0.044, 0.15778, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral32" type="MeshInstance3D" parent="."]
+position = Vector3(-0.06659, 0.0535, -0.45455)
+rotation = Vector3(1.50458, 2.20956, 0)
+scale = Vector3(0.044, 0.16624, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral33" type="MeshInstance3D" parent="."]
+position = Vector3(-0.36401, 0.0535, -0.6663)
+rotation = Vector3(1.61071, 1.8855, 0)
+scale = Vector3(0.044, 0.27567, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral34" type="MeshInstance3D" parent="."]
+position = Vector3(-0.11653, 0.0535, -0.79546)
+rotation = Vector3(1.53292, 2.20956, 0)
+scale = Vector3(0.044, 0.2905, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral35" type="MeshInstance3D" parent="."]
+position = Vector3(-0.52002, 0.0535, -0.95186)
+rotation = Vector3(1.59874, 1.8855, 0)
+scale = Vector3(0.044, 0.39365, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral36" type="MeshInstance3D" parent="."]
+position = Vector3(-0.16647, 0.0535, -1.13638)
+rotation = Vector3(1.54428, 2.20956, 0)
+scale = Vector3(0.044, 0.41484, 0.044)
+mesh = SubResource("G3")
+
+[node name="Thread7" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.0525, -0.735)
+rotation = Vector3(1.56059, -3.14159, 0)
+scale = Vector3(0.052, 1.47008, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral37" type="MeshInstance3D" parent="."]
+position = Vector3(0.06659, 0.0535, -0.45455)
+rotation = Vector3(1.63701, 0.93204, 0)
+scale = Vector3(0.044, 0.16624, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral38" type="MeshInstance3D" parent="."]
+position = Vector3(0.20801, 0.0535, -0.38074)
+rotation = Vector3(1.50102, 1.25609, 0)
+scale = Vector3(0.044, 0.15778, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral39" type="MeshInstance3D" parent="."]
+position = Vector3(0.11653, 0.0535, -0.79546)
+rotation = Vector3(1.60867, 0.93204, 0)
+scale = Vector3(0.044, 0.2905, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral40" type="MeshInstance3D" parent="."]
+position = Vector3(0.36401, 0.0535, -0.6663)
+rotation = Vector3(1.53088, 1.25609, 0)
+scale = Vector3(0.044, 0.27567, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral41" type="MeshInstance3D" parent="."]
+position = Vector3(0.16647, 0.0535, -1.13638)
+rotation = Vector3(1.59732, 0.93204, 0)
+scale = Vector3(0.044, 0.41484, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral42" type="MeshInstance3D" parent="."]
+position = Vector3(0.52002, 0.0535, -0.95186)
+rotation = Vector3(1.54285, 1.25609, 0)
+scale = Vector3(0.044, 0.39365, 0.044)
+mesh = SubResource("G3")
+
+[node name="Thread8" type="MeshInstance3D" parent="."]
+position = Vector3(0.41366, 0.0525, -0.51972)
+rotation = Vector3(1.55951, 2.46935, 0)
+scale = Vector3(0.052, 1.32858, 0.052)
+mesh = SubResource("G1")
+
+[node name="Spiral43" type="MeshInstance3D" parent="."]
+position = Vector3(0.30218, 0.0535, -0.26209)
+rotation = Vector3(1.62788, 0.20224, 0)
+scale = Vector3(0.044, 0.19282, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral44" type="MeshInstance3D" parent="."]
+position = Vector3(0.36076, 0.0535, -0.0839)
+rotation = Vector3(1.51149, 0.43753, 0)
+scale = Vector3(0.044, 0.18558, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral45" type="MeshInstance3D" parent="."]
+position = Vector3(0.52881, 0.0535, -0.45866)
+rotation = Vector3(1.60344, 0.20224, 0)
+scale = Vector3(0.044, 0.33707, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral46" type="MeshInstance3D" parent="."]
+position = Vector3(0.63132, 0.0535, -0.14682)
+rotation = Vector3(1.53688, 0.43753, 0)
+scale = Vector3(0.044, 0.32437, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral47" type="MeshInstance3D" parent="."]
+position = Vector3(0.75544, 0.0535, -0.65523)
+rotation = Vector3(1.59365, 0.20224, 0)
+scale = Vector3(0.044, 0.48139, 0.044)
+mesh = SubResource("G3")
+
+[node name="Spiral48" type="MeshInstance3D" parent="."]
+position = Vector3(0.90189, 0.0535, -0.20975)
+rotation = Vector3(1.54705, 0.43753, 0)
+scale = Vector3(0.044, 0.46325, 0.044)
+mesh = SubResource("G3")
+

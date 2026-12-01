@@ -1,0 +1,102 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="wood"]
+albedo_color = Color(0.22,0.105,0.04, 1)
+
+[sub_resource type="StandardMaterial3D" id="brass"]
+albedo_color = Color(0.72,0.46,0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="cord"]
+albedo_color = Color(0.8,0.76,0.57, 1)
+
+[sub_resource type="StandardMaterial3D" id="cloth"]
+albedo_color = Color(0.21,0.09,0.34, 1)
+
+[sub_resource type="StandardMaterial3D" id="crystal"]
+albedo_color = Color(0.42,0.86,1, 1)
+emission_enabled = true
+emission = Color(0.15, 0.7, 1, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="StandardMaterial3D" id="leather"]
+albedo_color = Color(0.13,0.075,0.043, 1)
+
+[sub_resource type="CylinderMesh" id="Mesh0"]
+material = SubResource("cloth")
+top_radius = 0.30
+bottom_radius = 0.74
+height = 0.50
+radial_segments = 20
+
+[sub_resource type="SphereMesh" id="Mesh1"]
+material = SubResource("cloth")
+radius = 0.45
+height = 0.99
+
+[sub_resource type="CylinderMesh" id="Mesh2"]
+material = SubResource("cloth")
+top_radius = 0.39
+bottom_radius = 0.65
+height = 1.10
+radial_segments = 18
+
+[sub_resource type="CylinderMesh" id="Mesh3"]
+material = SubResource("wood")
+top_radius = 0.049
+bottom_radius = 0.049
+height = 2.8556785533389433
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh4"]
+material = SubResource("brass")
+top_radius = 0.08
+bottom_radius = 0.11
+height = 0.2707397274136177
+radial_segments = 12
+rings = 1
+
+[sub_resource type="SphereMesh" id="Mesh5"]
+material = SubResource("crystal")
+radius = 0.16
+height = 0.48
+radial_segments = 8
+rings = 3
+
+[node name="Gear" type="Node3D"]
+
+[node name="Mantle" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.11, -0.04)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.85, 0.75)
+mesh = SubResource("Mesh0")
+
+[node name="Cowl" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.62, -0.1)
+rotation = Vector3(0.15, 0, 0)
+scale = Vector3(1, 1, 0.87)
+mesh = SubResource("Mesh1")
+
+[node name="Robe" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.05, -0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 0.85)
+mesh = SubResource("Mesh2")
+
+[node name="Staff" type="MeshInstance3D" parent="."]
+position = Vector3(0.64, 1.5650000000000002, 0.33999999999999997)
+rotation = Vector3(0.06307411789691225, 0, 0)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh3")
+
+[node name="Ferrule" type="MeshInstance3D" parent="."]
+position = Vector3(0.64, 2.8049999999999997, 0.42)
+rotation = Vector3(0.07393903765794041, 0, 0)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh4")
+
+[node name="Focus" type="MeshInstance3D" parent="."]
+position = Vector3(0.64, 3.13, 0.44)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh5")

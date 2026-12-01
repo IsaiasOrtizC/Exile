@@ -1,0 +1,317 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M3c404b0"]
+albedo_color = Color(0.04519, 0.05127, 0.07036, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G1"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.35
+bottom_radius = 0.5
+material = SubResource("M3c404b0")
+
+[sub_resource type="StandardMaterial3D" id="M39353a0"]
+albedo_color = Color(0.04092, 0.0356, 0.04231, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G3"]
+size = Vector3(1, 1, 1)
+material = SubResource("M39353a0")
+
+[sub_resource type="StandardMaterial3D" id="M973f440"]
+albedo_color = Color(0.30947, 0.04971, 0.05781, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G5"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.37
+bottom_radius = 0.5
+material = SubResource("M973f440")
+
+[sub_resource type="StandardMaterial3D" id="M91434c0"]
+albedo_color = Color(0.28315, 0.05613, 0.07227, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G7"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.4
+material = SubResource("M91434c0")
+
+[sub_resource type="StandardMaterial3D" id="M77634f0"]
+albedo_color = Color(0.18447, 0.12477, 0.07819, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G9"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.49
+bottom_radius = 0.5
+material = SubResource("M77634f0")
+
+[sub_resource type="StandardMaterial3D" id="Md6b57d0"]
+albedo_color = Color(0.67244, 0.46208, 0.20508, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G11"]
+size = Vector3(1, 1, 1)
+material = SubResource("Md6b57d0")
+
+[sub_resource type="StandardMaterial3D" id="Mb18a740"]
+albedo_color = Color(0.43966, 0.25415, 0.17465, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G13"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("Mb18a740")
+
+[sub_resource type="StandardMaterial3D" id="M8397a10"]
+albedo_color = Color(0.22697, 0.30947, 0.3564, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G15"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("M8397a10")
+
+[sub_resource type="StandardMaterial3D" id="M52636f0"]
+albedo_color = Color(0.08438, 0.12477, 0.15896, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G17"]
+radial_segments = 10
+rings = 0
+height = 1.0
+top_radius = 0.46
+bottom_radius = 0.5
+material = SubResource("M52636f0")
+
+[sub_resource type="StandardMaterial3D" id="M84939e0"]
+albedo_color = Color(0.23074, 0.29177, 0.34191, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G19"]
+size = Vector3(1, 1, 1)
+material = SubResource("M84939e0")
+
+[sub_resource type="StandardMaterial3D" id="M82919a0"]
+albedo_color = Color(0.22323, 0.28315, 0.32314, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G21"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("M82919a0")
+
+[sub_resource type="StandardMaterial3D" id="M9957530"]
+albedo_color = Color(0.31855, 0.09531, 0.0865, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G23"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("M9957530")
+
+[sub_resource type="StandardMaterial3D" id="Mae8b620"]
+albedo_color = Color(0.42327, 0.25818, 0.12214, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G25"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Mae8b620")
+
+[sub_resource type="StandardMaterial3D" id="Mc7d8d80"]
+albedo_color = Color(0.57112, 0.68669, 0.68669, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G27"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.03008
+bottom_radius = 0.5
+material = SubResource("Mc7d8d80")
+
+[sub_resource type="StandardMaterial3D" id="M7a383d0"]
+albedo_color = Color(0.19462, 0.03955, 0.04667, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G29"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7a383d0")
+
+[sub_resource type="StandardMaterial3D" id="Mc0a2780"]
+albedo_color = Color(0.52712, 0.36131, 0.18782, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G31"]
+size = Vector3(1, 1, 1)
+material = SubResource("Mc0a2780")
+
+[node name="WatchKnight" type="Node3D"]
+
+
+[node name="Body" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="LeftBoot" type="Node3D" parent="Body"]
+position = Vector3(-0.19, 1.01, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Leg" type="MeshInstance3D" parent="Body/LeftBoot"]
+position = Vector3(0, -0.355, 0)
+rotation = Vector3(3.14159, 0, 0)
+scale = Vector3(0.3, 0.71, 0.3)
+mesh = SubResource("G1")
+
+[node name="Boot" type="MeshInstance3D" parent="Body/LeftBoot"]
+position = Vector3(0, -0.84, 0.09)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.28, 0.29, 0.5)
+mesh = SubResource("G3")
+
+[node name="RightBoot" type="Node3D" parent="Body"]
+position = Vector3(0.19, 1.01, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Leg" type="MeshInstance3D" parent="Body/RightBoot"]
+position = Vector3(0, -0.355, 0)
+rotation = Vector3(3.14159, 0, 0)
+scale = Vector3(0.3, 0.71, 0.3)
+mesh = SubResource("G1")
+
+[node name="Boot" type="MeshInstance3D" parent="Body/RightBoot"]
+position = Vector3(0, -0.84, 0.09)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.28, 0.29, 0.5)
+mesh = SubResource("G3")
+
+[node name="Tabard" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 1.33, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.05, 0.91, 0.74)
+mesh = SubResource("G5")
+
+[node name="Breastplate" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 1.85, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.12, 0.71, 0.7)
+mesh = SubResource("G7")
+
+[node name="Belt" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 1.45, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.16, 0.74)
+mesh = SubResource("G9")
+
+[node name="CrownStripe" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 1.83, 0.32)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 0.55, 0.075)
+mesh = SubResource("G11")
+
+[node name="Head" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 2.42, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.62, 0.66, 0.6)
+mesh = SubResource("G13")
+
+[node name="Helmet" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 2.62, -0.005)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.54, 0.71)
+mesh = SubResource("G15")
+
+[node name="Brim" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 2.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.11, 0.77)
+mesh = SubResource("G17")
+
+[node name="Nasal" type="MeshInstance3D" parent="Body"]
+position = Vector3(0, 2.37, 0.307)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.087, 0.23, 0.1)
+mesh = SubResource("G19")
+
+[node name="Shoulder" type="MeshInstance3D" parent="Body"]
+position = Vector3(-0.47, 2.07, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.49, 0.34, 0.51)
+mesh = SubResource("G21")
+
+[node name="Arm" type="MeshInstance3D" parent="Body"]
+position = Vector3(-0.535, 1.755, 0.115)
+rotation = Vector3(2.53249, -0.63651, 0)
+scale = Vector3(0.28, 0.4999, 0.28)
+mesh = SubResource("G23")
+
+[node name="Shoulder2" type="MeshInstance3D" parent="Body"]
+position = Vector3(0.47, 2.07, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.49, 0.34, 0.51)
+mesh = SubResource("G21")
+
+[node name="Arm2" type="MeshInstance3D" parent="Body"]
+position = Vector3(0.535, 1.755, 0.115)
+rotation = Vector3(2.53249, 0.63651, 0)
+scale = Vector3(0.28, 0.4999, 0.28)
+mesh = SubResource("G23")
+
+[node name="Spear" type="Node3D" parent="Body"]
+position = Vector3(0.56, 1.57, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Shaft" type="MeshInstance3D" parent="Body/Spear"]
+position = Vector3(0, 0.005, 0.3)
+rotation = Vector3(1.34183, 0, 0)
+scale = Vector3(0.122, 2.42324, 0.122)
+mesh = SubResource("G25")
+
+[node name="Head" type="MeshInstance3D" parent="Body/Spear"]
+position = Vector3(0, 0.32, 1.705)
+rotation = Vector3(1.33971, 0, 0)
+scale = Vector3(0.266, 0.52393, 0.266)
+mesh = SubResource("G27")
+
+[node name="Shield" type="MeshInstance3D" parent="Body"]
+position = Vector3(-0.56, 1.51, 0.33)
+rotation = Vector3(-0.07, -0.28, 0)
+scale = Vector3(0.57, 0.9, 0.16)
+mesh = SubResource("G29")
+
+[node name="ShieldBoss" type="MeshInstance3D" parent="Body"]
+position = Vector3(-0.56, 1.51, 0.42)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.2, 0.2, 0.09)
+mesh = SubResource("G31")
+

@@ -1,0 +1,202 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="wood"]
+albedo_color = Color(0.22,0.105,0.04, 1)
+
+[sub_resource type="StandardMaterial3D" id="brass"]
+albedo_color = Color(0.72,0.46,0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="cord"]
+albedo_color = Color(0.8,0.76,0.57, 1)
+
+[sub_resource type="StandardMaterial3D" id="cloth"]
+albedo_color = Color(0.055,0.21,0.13, 1)
+
+[sub_resource type="StandardMaterial3D" id="crystal"]
+albedo_color = Color(0.42,0.86,1, 1)
+emission_enabled = true
+emission = Color(0.15, 0.7, 1, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="StandardMaterial3D" id="leather"]
+albedo_color = Color(0.13,0.075,0.043, 1)
+
+[sub_resource type="CylinderMesh" id="Mesh0"]
+material = SubResource("cloth")
+top_radius = 0.30
+bottom_radius = 0.74
+height = 0.50
+radial_segments = 20
+
+[sub_resource type="SphereMesh" id="Mesh1"]
+material = SubResource("cloth")
+radius = 0.40
+height = 0.53
+
+[sub_resource type="CylinderMesh" id="Mesh2"]
+material = SubResource("leather")
+top_radius = 0.2
+bottom_radius = 0.145
+height = 1.4150971698084904
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh3"]
+material = SubResource("cord")
+top_radius = 0.06
+bottom_radius = 0.041
+height = 0.37161808352124076
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh4"]
+material = SubResource("cord")
+top_radius = 0.06
+bottom_radius = 0.041
+height = 0.4412765572744603
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh5"]
+material = SubResource("cord")
+top_radius = 0.06
+bottom_radius = 0.041
+height = 0.5124451190127581
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh6"]
+material = SubResource("wood")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.29832867780352607
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh7"]
+material = SubResource("wood")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.26870057685088805
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh8"]
+material = SubResource("wood")
+top_radius = 0.059
+bottom_radius = 0.059
+height = 0.26248809496813374
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh9"]
+material = SubResource("wood")
+top_radius = 0.059
+bottom_radius = 0.059
+height = 0.26476404589747454
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh10"]
+material = SubResource("wood")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.2758622844826743
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh11"]
+material = SubResource("wood")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.31543620591175003
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh12"]
+material = SubResource("cord")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 1.4983324063771695
+radial_segments = 12
+rings = 1
+
+[node name="Gear" type="Node3D"]
+
+[node name="Mantle" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.11, -0.04)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.85, 0.75)
+mesh = SubResource("Mesh0")
+
+[node name="Cap" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.63, -0.11)
+rotation = Vector3(0.25, 0, -0.2)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh1")
+
+[node name="Quiver" type="MeshInstance3D" parent="."]
+position = Vector3(0.01999999999999999, 1.8399999999999999, -0.315)
+rotation = Vector3(-0.03534061870674096, 0, -0.5016040541891205)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh2")
+
+[node name="Fletching0" type="MeshInstance3D" parent="."]
+position = Vector3(0.395, 2.61, -0.35)
+rotation = Vector3(0, 0, -0.4154920959408907)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh3")
+
+[node name="Fletching1" type="MeshInstance3D" parent="."]
+position = Vector3(0.48000000000000004, 2.6475, -0.35)
+rotation = Vector3(0, 0, -0.3468348975810076)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh4")
+
+[node name="Fletching2" type="MeshInstance3D" parent="."]
+position = Vector3(0.565, 2.6849999999999996, -0.35)
+rotation = Vector3(0, 0, -0.29706421234104297)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh5")
+
+[node name="Limb1" type="MeshInstance3D" parent="."]
+position = Vector3(0.46499999999999997, 0.97, 0.455)
+rotation = Vector3(0.6063127124958567, 0, -0.20539538918976727)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh6")
+
+[node name="Limb2" type="MeshInstance3D" parent="."]
+position = Vector3(0.525, 1.205, 0.6000000000000001)
+rotation = Vector3(0.46295472794035675, 0, -0.29544083714372027)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh7")
+
+[node name="Limb3" type="MeshInstance3D" parent="."]
+position = Vector3(0.575, 1.4500000000000002, 0.65)
+rotation = Vector3(-0.07626784921923375, 0, -0.11487660541689881)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh8")
+
+[node name="Limb4" type="MeshInstance3D" parent="."]
+position = Vector3(0.605, 1.71, 0.66)
+rotation = Vector3(0.15165861318859655, 0, -0.11487660541689923)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh9")
+
+[node name="Limb5" type="MeshInstance3D" parent="."]
+position = Vector3(0.65, 1.9649999999999999, 0.63)
+rotation = Vector3(-0.3709486450042097, 0, -0.23554498072086374)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh10")
+
+[node name="Limb6" type="MeshInstance3D" parent="."]
+position = Vector3(0.7050000000000001, 2.205, 0.475)
+rotation = Vector3(-0.7284914666386457, 0, -0.21406068356382124)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh11")
+
+[node name="Bowstring" type="MeshInstance3D" parent="."]
+position = Vector3(0.585, 1.585, 0.37)
+rotation = Vector3(0, 0, -0.19477776478256328)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("Mesh12")

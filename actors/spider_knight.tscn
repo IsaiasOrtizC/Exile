@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://actors/groomed_knight.glb" id="knight"]
+[ext_resource type="Shader" path="res://actors/contact_shadow.gdshader" id="shadow"]
+
+[sub_resource type="ShaderMaterial" id="Occlusion"]
+shader = ExtResource("shadow")
+
+[sub_resource type="PlaneMesh" id="ShadowFootprint"]
+size = Vector2(3.7, 3.2)
+material = SubResource("Occlusion")
+
+[node name="SpiderKnight" instance=ExtResource("knight")]
+
+[node name="Contact" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.055, -0.25)
+cast_shadow = 0
+mesh = SubResource("ShadowFootprint")

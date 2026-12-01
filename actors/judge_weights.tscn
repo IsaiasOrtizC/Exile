@@ -1,0 +1,95 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Mb89a690"]
+albedo_color = Color(0.47932, 0.32314, 0.14126, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G1"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Mb89a690")
+
+[sub_resource type="StandardMaterial3D" id="Maf956d0"]
+albedo_color = Color(0.42869, 0.30054, 0.15293, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G3"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Maf956d0")
+
+[sub_resource type="StandardMaterial3D" id="Mab8a5a0"]
+albedo_color = Color(0.40724, 0.25415, 0.10224, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G5"]
+radial_segments = 16
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.24
+material = SubResource("Mab8a5a0")
+
+[node name="Weights" type="Node3D"]
+
+
+[node name="Beam" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(1.5708, 1.5708, 0)
+scale = Vector3(0.094, 0.96, 0.094)
+mesh = SubResource("G1")
+
+[node name="Link" type="MeshInstance3D" parent="."]
+position = Vector3(-0.43, -0.225, 0.09)
+rotation = Vector3(2.76109, 0, 0)
+scale = Vector3(0.026, 0.48466, 0.026)
+mesh = SubResource("G3")
+
+[node name="Link2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.35206, -0.225, -0.045)
+rotation = Vector3(2.76109, 2.0944, 0)
+scale = Vector3(0.026, 0.48466, 0.026)
+mesh = SubResource("G3")
+
+[node name="Link3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.50794, -0.225, -0.045)
+rotation = Vector3(2.76109, -2.0944, 0)
+scale = Vector3(0.026, 0.48466, 0.026)
+mesh = SubResource("G3")
+
+[node name="Weight" type="MeshInstance3D" parent="."]
+position = Vector3(-0.43, -0.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.42, 0.13, 0.42)
+mesh = SubResource("G5")
+
+[node name="Link4" type="MeshInstance3D" parent="."]
+position = Vector3(0.43, -0.225, 0.09)
+rotation = Vector3(2.76109, 0, 0)
+scale = Vector3(0.026, 0.48466, 0.026)
+mesh = SubResource("G3")
+
+[node name="Link5" type="MeshInstance3D" parent="."]
+position = Vector3(0.50794, -0.225, -0.045)
+rotation = Vector3(2.76109, 2.0944, 0)
+scale = Vector3(0.026, 0.48466, 0.026)
+mesh = SubResource("G3")
+
+[node name="Link6" type="MeshInstance3D" parent="."]
+position = Vector3(0.35206, -0.225, -0.045)
+rotation = Vector3(2.76109, -2.0944, 0)
+scale = Vector3(0.026, 0.48466, 0.026)
+mesh = SubResource("G3")
+
+[node name="Weight2" type="MeshInstance3D" parent="."]
+position = Vector3(0.43, -0.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.42, 0.13, 0.42)
+mesh = SubResource("G5")
+
