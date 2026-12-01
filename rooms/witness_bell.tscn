@@ -1,0 +1,155 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M71665a0"]
+albedo_color = Color(0.16513, 0.13287, 0.10224, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G1"]
+size = Vector3(1, 1, 1)
+material = SubResource("M71665a0")
+
+[sub_resource type="StandardMaterial3D" id="M5947370"]
+albedo_color = Color(0.0999, 0.06301, 0.0382, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G3"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5947370")
+
+[sub_resource type="StandardMaterial3D" id="M71594b0"]
+albedo_color = Color(0.16513, 0.0999, 0.07036, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G5"]
+size = Vector3(1, 1, 1)
+material = SubResource("M71594b0")
+
+[sub_resource type="StandardMaterial3D" id="M966f460"]
+albedo_color = Color(0.30499, 0.15896, 0.06125, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G7"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("M966f460")
+
+[sub_resource type="StandardMaterial3D" id="Mad85570"]
+albedo_color = Color(0.41789, 0.23455, 0.09531, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G9"]
+radial_segments = 24
+rings = 0
+height = 1.0
+top_radius = 0.23
+bottom_radius = 0.46
+material = SubResource("Mad85570")
+
+[sub_resource type="CylinderMesh" id="G10"]
+radial_segments = 24
+rings = 0
+height = 1.0
+top_radius = 0.34
+bottom_radius = 0.48
+material = SubResource("Mad85570")
+
+[sub_resource type="CylinderMesh" id="G11"]
+radial_segments = 24
+rings = 0
+height = 1.0
+top_radius = 0.36
+bottom_radius = 0.5
+material = SubResource("Mad85570")
+
+[sub_resource type="CylinderMesh" id="G12"]
+radial_segments = 24
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.48
+material = SubResource("Mad85570")
+
+[sub_resource type="StandardMaterial3D" id="M6657440"]
+albedo_color = Color(0.13287, 0.09531, 0.05781, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G14"]
+radius = 0.5
+height = 1.0
+radial_segments = 8
+rings = 3
+radial_segment_offset = 0
+material = SubResource("M6657440")
+
+[node name="WitnessBell" type="Node3D"]
+
+
+[node name="Foot" type="MeshInstance3D" parent="."]
+position = Vector3(-0.75, 0.1, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.5, 0.2, 0.9)
+mesh = SubResource("G1")
+
+[node name="Post" type="MeshInstance3D" parent="."]
+position = Vector3(-0.75, 0.92, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 1.7, 0.18)
+mesh = SubResource("G3")
+
+[node name="Foot2" type="MeshInstance3D" parent="."]
+position = Vector3(0.75, 0.1, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.5, 0.2, 0.9)
+mesh = SubResource("G1")
+
+[node name="Post2" type="MeshInstance3D" parent="."]
+position = Vector3(0.75, 0.92, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 1.7, 0.18)
+mesh = SubResource("G3")
+
+[node name="Beam" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.86, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 0.18, 0.22)
+mesh = SubResource("G5")
+
+[node name="Hook" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.63, 0)
+rotation = Vector3(3.14159, 0, 0)
+scale = Vector3(0.11, 0.24, 0.11)
+mesh = SubResource("G7")
+
+[node name="BronzeBell" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.41, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.52, 0.22, 0.52)
+mesh = SubResource("G9")
+
+[node name="BronzeBell2" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.16, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.66, 0.45, 0.66)
+mesh = SubResource("G10")
+
+[node name="BronzeBell3" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.92, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.86, 0.17, 0.86)
+mesh = SubResource("G11")
+
+[node name="BronzeBell4" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.82, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.9, 0.07, 0.9)
+mesh = SubResource("G12")
+
+[node name="Clapper" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.71, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.19, 0.28, 0.19)
+mesh = SubResource("G14")
+

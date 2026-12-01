@@ -1,0 +1,1251 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M463b370"]
+albedo_color = Color(0.06125, 0.04374, 0.0382, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G1"]
+size = Vector3(1, 1, 1)
+material = SubResource("M463b370")
+
+[sub_resource type="StandardMaterial3D" id="M6450460"]
+albedo_color = Color(0.12744, 0.08022, 0.06125, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G3"]
+size = Vector3(1, 1, 1)
+material = SubResource("M6450460")
+
+[sub_resource type="StandardMaterial3D" id="M7c66500"]
+albedo_color = Color(0.20156, 0.13287, 0.08022, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G5"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7c66500")
+
+[sub_resource type="StandardMaterial3D" id="M7248400"]
+albedo_color = Color(0.16827, 0.0648, 0.05127, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G7"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7248400")
+
+[sub_resource type="StandardMaterial3D" id="M5263590"]
+albedo_color = Color(0.08438, 0.12477, 0.0999, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G9"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5263590")
+
+[sub_resource type="StandardMaterial3D" id="M6757470"]
+albedo_color = Color(0.13563, 0.09531, 0.06301, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G11"]
+size = Vector3(1, 1, 1)
+material = SubResource("M6757470")
+
+[sub_resource type="StandardMaterial3D" id="M4e535f0"]
+albedo_color = Color(0.07619, 0.0865, 0.11444, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G13"]
+size = Vector3(1, 1, 1)
+material = SubResource("M4e535f0")
+
+[sub_resource type="StandardMaterial3D" id="M93846e0"]
+albedo_color = Color(0.29177, 0.23074, 0.15593, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G15"]
+size = Vector3(1, 1, 1)
+material = SubResource("M93846e0")
+
+[node name="Archive" type="Node3D"]
+
+
+[node name="Stacks" type="Node3D" parent="."]
+position = Vector3(-10, 0, -7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Case" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0, 1.44, -0.33)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.9, 2.88, 0.2)
+mesh = SubResource("G1")
+
+[node name="Upright" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Upright2" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Shelf" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0, 0.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-1.2, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume2" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.87, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume3" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.54, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume4" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.21, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume5" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.12, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume6" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.45, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume7" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.78, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume8" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(1.11, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Shelf2" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0, 0.97, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume9" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-1.2, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume10" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.87, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume11" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.54, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume12" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.21, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume13" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.12, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume14" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.45, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume15" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.78, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume16" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(1.11, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Shelf3" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0, 1.79, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume17" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-1.2, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume18" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.87, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume19" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.54, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume20" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(-0.21, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume21" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.12, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume22" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.45, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume23" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0.78, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume24" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(1.11, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Shelf4" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0, 2.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Cornice" type="MeshInstance3D" parent="Stacks"]
+position = Vector3(0, 3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1, 0.18, 0.87)
+mesh = SubResource("G15")
+
+[node name="Stacks2" type="Node3D" parent="."]
+position = Vector3(-13.1, 0, -7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Case" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0, 1.44, -0.33)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.9, 2.88, 0.2)
+mesh = SubResource("G1")
+
+[node name="Upright" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Upright2" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Shelf" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0, 0.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-1.2, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume2" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.87, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume3" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.54, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume4" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.21, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume5" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.12, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume6" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.45, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume7" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.78, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume8" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(1.11, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Shelf2" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0, 0.97, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume9" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-1.2, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume10" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.87, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume11" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.54, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume12" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.21, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume13" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.12, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume14" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.45, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume15" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.78, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume16" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(1.11, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Shelf3" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0, 1.79, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume17" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-1.2, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume18" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.87, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume19" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.54, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume20" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(-0.21, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume21" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.12, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume22" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.45, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume23" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0.78, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume24" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(1.11, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Shelf4" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0, 2.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Cornice" type="MeshInstance3D" parent="Stacks2"]
+position = Vector3(0, 3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1, 0.18, 0.87)
+mesh = SubResource("G15")
+
+[node name="Stacks3" type="Node3D" parent="."]
+position = Vector3(-16.2, 0, -7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Case" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0, 1.44, -0.33)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.9, 2.88, 0.2)
+mesh = SubResource("G1")
+
+[node name="Upright" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Upright2" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Shelf" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0, 0.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-1.2, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume2" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.87, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume3" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.54, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume4" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.21, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume5" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.12, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume6" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.45, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume7" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.78, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume8" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(1.11, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Shelf2" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0, 0.97, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume9" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-1.2, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume10" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.87, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume11" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.54, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume12" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.21, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume13" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.12, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume14" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.45, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume15" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.78, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume16" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(1.11, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Shelf3" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0, 1.79, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume17" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-1.2, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume18" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.87, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume19" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.54, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume20" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(-0.21, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume21" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.12, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume22" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.45, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume23" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0.78, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume24" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(1.11, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Shelf4" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0, 2.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Cornice" type="MeshInstance3D" parent="Stacks3"]
+position = Vector3(0, 3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1, 0.18, 0.87)
+mesh = SubResource("G15")
+
+[node name="Stacks4" type="Node3D" parent="."]
+position = Vector3(10, 0, -7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Case" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0, 1.44, -0.33)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.9, 2.88, 0.2)
+mesh = SubResource("G1")
+
+[node name="Upright" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Upright2" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Shelf" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0, 0.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-1.2, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume2" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.87, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume3" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.54, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume4" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.21, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume5" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.12, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume6" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.45, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume7" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.78, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume8" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(1.11, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Shelf2" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0, 0.97, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume9" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-1.2, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume10" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.87, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume11" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.54, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume12" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.21, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume13" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.12, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume14" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.45, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume15" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.78, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume16" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(1.11, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Shelf3" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0, 1.79, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume17" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-1.2, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume18" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.87, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume19" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.54, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume20" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(-0.21, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume21" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.12, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume22" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.45, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume23" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0.78, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume24" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(1.11, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Shelf4" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0, 2.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Cornice" type="MeshInstance3D" parent="Stacks4"]
+position = Vector3(0, 3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1, 0.18, 0.87)
+mesh = SubResource("G15")
+
+[node name="Stacks5" type="Node3D" parent="."]
+position = Vector3(13.1, 0, -7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Case" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0, 1.44, -0.33)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.9, 2.88, 0.2)
+mesh = SubResource("G1")
+
+[node name="Upright" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Upright2" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Shelf" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0, 0.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-1.2, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume2" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.87, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume3" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.54, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume4" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.21, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume5" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.12, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume6" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.45, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume7" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.78, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume8" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(1.11, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Shelf2" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0, 0.97, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume9" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-1.2, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume10" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.87, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume11" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.54, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume12" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.21, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume13" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.12, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume14" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.45, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume15" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.78, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume16" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(1.11, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Shelf3" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0, 1.79, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume17" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-1.2, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume18" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.87, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume19" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.54, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume20" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(-0.21, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume21" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.12, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume22" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.45, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume23" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0.78, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume24" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(1.11, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Shelf4" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0, 2.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Cornice" type="MeshInstance3D" parent="Stacks5"]
+position = Vector3(0, 3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1, 0.18, 0.87)
+mesh = SubResource("G15")
+
+[node name="Stacks6" type="Node3D" parent="."]
+position = Vector3(16.2, 0, -7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Case" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0, 1.44, -0.33)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.9, 2.88, 0.2)
+mesh = SubResource("G1")
+
+[node name="Upright" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Upright2" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(1.42, 1.47, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.14, 2.94, 0.67)
+mesh = SubResource("G3")
+
+[node name="Shelf" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0, 0.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-1.2, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume2" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.87, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume3" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.54, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume4" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.21, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume5" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.12, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume6" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.45, 0.52, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume7" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.78, 0.52, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume8" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(1.11, 0.52, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Shelf2" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0, 0.97, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume9" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-1.2, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume10" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.87, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume11" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.54, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume12" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.21, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume13" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.12, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume14" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.45, 1.34, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume15" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.78, 1.34, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume16" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(1.11, 1.34, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Shelf3" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0, 1.79, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Volume17" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-1.2, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume18" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.87, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume19" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.54, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume20" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(-0.21, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G13")
+
+[node name="Volume21" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.12, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G7")
+
+[node name="Volume22" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.45, 2.16, 0.05)
+rotation = Vector3(0, 0, 0.045)
+scale = Vector3(0.23, 0.61, 0.43)
+mesh = SubResource("G9")
+
+[node name="Volume23" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0.78, 2.16, 0.05)
+rotation = Vector3(0, 0, -0.045)
+scale = Vector3(0.23, 0.68, 0.43)
+mesh = SubResource("G11")
+
+[node name="Volume24" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(1.11, 2.16, 0.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.54, 0.43)
+mesh = SubResource("G13")
+
+[node name="Shelf4" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0, 2.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95, 0.11, 0.73)
+mesh = SubResource("G5")
+
+[node name="Cornice" type="MeshInstance3D" parent="Stacks6"]
+position = Vector3(0, 3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1, 0.18, 0.87)
+mesh = SubResource("G15")
+

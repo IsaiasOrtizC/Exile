@@ -1,0 +1,2570 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://rooms/weathered_surface.gdshader" id="SurfaceWeather"]
+
+[ext_resource type="Texture2D" path="res://rooms/masonry_grain.png" id="MicroRelief"]
+
+[sub_resource type="StandardMaterial3D" id="Maaa08d0"]
+albedo_color = Color(0.40198, 0.35153, 0.26636, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G1"]
+size = Vector3(1, 1, 1)
+material = SubResource("Maaa08d0")
+
+[sub_resource type="StandardMaterial3D" id="M634e470"]
+albedo_color = Color(0.12477, 0.07619, 0.06301, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G3"]
+size = Vector3(1, 1, 1)
+material = SubResource("M634e470")
+
+[sub_resource type="StandardMaterial3D" id="M6652480"]
+albedo_color = Color(0.13287, 0.08438, 0.0648, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G5"]
+size = Vector3(1, 1, 1)
+material = SubResource("M6652480")
+
+[sub_resource type="StandardMaterial3D" id="M354d500"]
+albedo_color = Color(0.0356, 0.07421, 0.08022, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G7"]
+size = Vector3(1, 1, 1)
+material = SubResource("M354d500")
+
+[sub_resource type="StandardMaterial3D" id="M816e570"]
+albedo_color = Color(0.21953, 0.15593, 0.09531, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G9"]
+size = Vector3(1, 1, 1)
+material = SubResource("M816e570")
+
+[sub_resource type="StandardMaterial3D" id="Mb9a3840"]
+albedo_color = Color(0.48515, 0.36625, 0.23074, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G11"]
+size = Vector3(1, 1, 1)
+material = SubResource("Mb9a3840")
+
+[sub_resource type="StandardMaterial3D" id="M61514b0"]
+albedo_color = Color(0.11954, 0.08228, 0.07036, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G13"]
+size = Vector3(1, 1, 1)
+material = SubResource("M61514b0")
+
+[sub_resource type="StandardMaterial3D" id="M495e640"]
+albedo_color = Color(0.06663, 0.11193, 0.12744, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G15"]
+size = Vector3(1, 1, 1)
+material = SubResource("M495e640")
+
+[sub_resource type="StandardMaterial3D" id="M55777a0"]
+albedo_color = Color(0.09084, 0.18447, 0.19462, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G17"]
+size = Vector3(1, 1, 1)
+material = SubResource("M55777a0")
+
+[sub_resource type="StandardMaterial3D" id="M9685760"]
+albedo_color = Color(0.30499, 0.23455, 0.18116, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G19"]
+size = Vector3(1, 1, 1)
+material = SubResource("M9685760")
+
+[sub_resource type="StandardMaterial3D" id="Mb4a48a0"]
+albedo_color = Color(0.45641, 0.37124, 0.25415, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G21"]
+size = Vector3(1, 1, 1)
+material = SubResource("Mb4a48a0")
+
+[sub_resource type="StandardMaterial3D" id="M9d95840"]
+albedo_color = Color(0.33716, 0.30054, 0.23074, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G23"]
+size = Vector3(1, 1, 1)
+material = SubResource("M9d95840")
+
+[sub_resource type="StandardMaterial3D" id="Ma494870"]
+albedo_color = Color(0.37124, 0.29614, 0.24228, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G25"]
+size = Vector3(1, 1, 1)
+material = SubResource("Ma494870")
+
+[sub_resource type="StandardMaterial3D" id="M7d5f460"]
+albedo_color = Color(0.20508, 0.11444, 0.06125, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G27"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7d5f460")
+
+[sub_resource type="StandardMaterial3D" id="M9274560"]
+albedo_color = Color(0.28744, 0.17465, 0.09306, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G29"]
+size = Vector3(1, 1, 1)
+material = SubResource("M9274560")
+
+[sub_resource type="StandardMaterial3D" id="M7861490"]
+albedo_color = Color(0.18782, 0.11954, 0.06663, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G31"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7861490")
+
+[sub_resource type="StandardMaterial3D" id="M3978730"]
+albedo_color = Color(0.04092, 0.18782, 0.17144, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G33"]
+size = Vector3(1, 1, 1)
+material = SubResource("M3978730")
+
+[sub_resource type="CylinderMesh" id="G34"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.06
+material = SubResource("M3978730")
+
+[sub_resource type="StandardMaterial3D" id="Md5bd940"]
+albedo_color = Color(0.66539, 0.50888, 0.29614, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G36"]
+size = Vector3(1, 1, 1)
+material = SubResource("Md5bd940")
+
+[sub_resource type="CylinderMesh" id="G37"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.06
+material = SubResource("Md5bd940")
+
+[sub_resource type="StandardMaterial3D" id="Ma58a640"]
+albedo_color = Color(0.37626, 0.25415, 0.12744, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G39"]
+size = Vector3(1, 1, 1)
+material = SubResource("Ma58a640")
+
+[sub_resource type="StandardMaterial3D" id="M80999b0"]
+albedo_color = Color(0.21586, 0.31855, 0.32778, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G41"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("M80999b0")
+
+[sub_resource type="StandardMaterial3D" id="M9cb2ae0"]
+albedo_color = Color(0.33245, 0.4452, 0.42327, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G43"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("M9cb2ae0")
+
+[sub_resource type="StandardMaterial3D" id="M9951460"]
+albedo_color = Color(0.31855, 0.08228, 0.06125, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G45"]
+size = Vector3(1, 1, 1)
+material = SubResource("M9951460")
+
+[sub_resource type="CylinderMesh" id="G46"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.06
+material = SubResource("M9951460")
+
+[sub_resource type="StandardMaterial3D" id="Mce91600"]
+albedo_color = Color(0.61721, 0.28315, 0.11697, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G48"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("Mce91600")
+
+[sub_resource type="StandardMaterial3D" id="Mb463480"]
+albedo_color = Color(0.45641, 0.12477, 0.0648, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G50"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("Mb463480")
+
+[sub_resource type="StandardMaterial3D" id="M496b8a0"]
+albedo_color = Color(0.06663, 0.14703, 0.25415, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G52"]
+size = Vector3(1, 1, 1)
+material = SubResource("M496b8a0")
+
+[sub_resource type="CylinderMesh" id="G53"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.06
+material = SubResource("M496b8a0")
+
+[sub_resource type="StandardMaterial3D" id="M6a7eaa0"]
+albedo_color = Color(0.14413, 0.20864, 0.40198, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G55"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("M6a7eaa0")
+
+[sub_resource type="StandardMaterial3D" id="M8ba0a20"]
+albedo_color = Color(0.25818, 0.35153, 0.36131, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G57"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("M8ba0a20")
+
+[sub_resource type="StandardMaterial3D" id="Ma9753e0"]
+albedo_color = Color(0.39676, 0.17789, 0.04817, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G59"]
+size = Vector3(1, 1, 1)
+material = SubResource("Ma9753e0")
+
+[sub_resource type="CylinderMesh" id="G60"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.06
+material = SubResource("Ma9753e0")
+
+[sub_resource type="StandardMaterial3D" id="M9f52530"]
+albedo_color = Color(0.3467, 0.08438, 0.0865, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G62"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("M9f52530")
+
+[sub_resource type="StandardMaterial3D" id="Ma4a0640"]
+albedo_color = Color(0.37124, 0.35153, 0.12744, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G64"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+radial_segment_offset = 0
+material = SubResource("Ma4a0640")
+
+[sub_resource type="StandardMaterial3D" id="M9c79550"]
+albedo_color = Color(0.33245, 0.1912, 0.09084, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G66"]
+size = Vector3(1, 1, 1)
+material = SubResource("M9c79550")
+
+[sub_resource type="StandardMaterial3D" id="M56615f0"]
+albedo_color = Color(0.09306, 0.11954, 0.11444, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G68"]
+size = Vector3(1, 1, 1)
+material = SubResource("M56615f0")
+
+[sub_resource type="StandardMaterial3D" id="Ma7745f0"]
+albedo_color = Color(0.38643, 0.17465, 0.11444, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G70"]
+radial_segments = 10
+rings = 0
+height = 1.0
+top_radius = 0.38
+bottom_radius = 0.49
+material = SubResource("Ma7745f0")
+
+[sub_resource type="StandardMaterial3D" id="M72664f0"]
+albedo_color = Color(0.16827, 0.13287, 0.07819, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G72"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("M72664f0")
+
+[sub_resource type="StandardMaterial3D" id="Mb682430"]
+albedo_color = Color(0.46778, 0.22323, 0.05613, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G74"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.025
+material = SubResource("Mb682430")
+
+[sub_resource type="StandardMaterial3D" id="M497b790"]
+albedo_color = Color(0.06663, 0.19807, 0.1912, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G76"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.025
+material = SubResource("M497b790")
+
+[sub_resource type="StandardMaterial3D" id="M9d514a0"]
+albedo_color = Color(0.33716, 0.08228, 0.06848, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G78"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.025
+material = SubResource("M9d514a0")
+
+[sub_resource type="ShaderMaterial" id="Wear0aaa08d"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.6811, 0.6497, 0.5901, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1634e47"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.3884, 0.3225, 0.3005, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1665248"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.4004, 0.3376, 0.3062, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1816e57"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.5070, 0.4474, 0.3751, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1b9a384"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.7311, 0.6620, 0.5646, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear161514b"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.3837, 0.3335, 0.3146, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0495e64"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3127, 0.3787, 0.3975, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0968576"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.5964, 0.5431, 0.4960, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0b4a48a"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.7160, 0.6657, 0.5841, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear09d9584"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.6300, 0.6049, 0.5515, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0a49487"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.6548, 0.6045, 0.5637, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear17d5f46"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.4832, 0.3890, 0.3105, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1927456"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.5673, 0.4731, 0.3789, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1786149"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.4675, 0.3953, 0.3199, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2397873"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.2417, 0.4186, 0.4046, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2d5bd94"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.7519, 0.6845, 0.5694, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1a58a64"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.6442, 0.5594, 0.4400, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2995146"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.5147, 0.3125, 0.2816, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2496b8a"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.2939, 0.3894, 0.4765, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2a9753e"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.5719, 0.4259, 0.2714, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear19c7955"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.6031, 0.4932, 0.3801, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear356615f"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 3
+shader_parameter/base_tint = Color(0.3570, 0.3915, 0.3853, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2b68243"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.6171, 0.4710, 0.2941, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2497b79"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.2936, 0.4340, 0.4284, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear29d514a"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.5281, 0.3147, 0.2950, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[node name="Market" type="Node3D"]
+
+
+[node name="MerchantHouses" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="House" type="Node3D" parent="MerchantHouses"]
+position = Vector3(-18, 0, -11.3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Facade" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(0, 2.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.92, 5, 2.8)
+mesh = SubResource("G1")
+material_override = SubResource("Wear0aaa08d")
+
+[node name="TimberStud" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(-4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud2" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(-2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud3" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud4" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="UpperBeam" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(0, 3.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.88, 0.23, 0.18)
+mesh = SubResource("G5")
+material_override = SubResource("Wear1665248")
+
+[node name="Window" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(-2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(-2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(-2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Window2" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel2" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion2" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Door" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(0, 1.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 2.7, 0.18)
+mesh = SubResource("G13")
+material_override = SubResource("Wear161514b")
+
+[node name="Eaves" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(0, 5.34, 0.02)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(9.34, 0.36, 3.35)
+mesh = SubResource("G15")
+material_override = SubResource("Wear0495e64")
+
+[node name="Tiles" type="MeshInstance3D" parent="MerchantHouses/House"]
+position = Vector3(0, 5.6, 0.35)
+rotation = Vector3(0.23, 0, 0)
+scale = Vector3(9.35, 0.17, 3.15)
+mesh = SubResource("G17")
+
+[node name="House2" type="Node3D" parent="MerchantHouses"]
+position = Vector3(-9, 0, -11.3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Facade" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(0, 2.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.92, 5, 2.8)
+mesh = SubResource("G19")
+material_override = SubResource("Wear0968576")
+
+[node name="TimberStud" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(-4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud2" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(-2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud3" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud4" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="UpperBeam" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(0, 3.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.88, 0.23, 0.18)
+mesh = SubResource("G5")
+material_override = SubResource("Wear1665248")
+
+[node name="Window" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(-2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(-2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(-2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Window2" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel2" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion2" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Door" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(0, 1.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 2.7, 0.18)
+mesh = SubResource("G13")
+material_override = SubResource("Wear161514b")
+
+[node name="Eaves" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(0, 5.34, 0.02)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(9.34, 0.36, 3.35)
+mesh = SubResource("G15")
+material_override = SubResource("Wear0495e64")
+
+[node name="Tiles" type="MeshInstance3D" parent="MerchantHouses/House2"]
+position = Vector3(0, 5.6, 0.35)
+rotation = Vector3(0.23, 0, 0)
+scale = Vector3(9.35, 0.17, 3.15)
+mesh = SubResource("G17")
+
+[node name="House3" type="Node3D" parent="MerchantHouses"]
+position = Vector3(0, 0, -11.3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Facade" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(0, 2.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.92, 5, 2.8)
+mesh = SubResource("G21")
+material_override = SubResource("Wear0b4a48a")
+
+[node name="TimberStud" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(-4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud2" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(-2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud3" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud4" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="UpperBeam" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(0, 3.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.88, 0.23, 0.18)
+mesh = SubResource("G5")
+material_override = SubResource("Wear1665248")
+
+[node name="Window" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(-2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(-2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(-2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Window2" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel2" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion2" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Door" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(0, 1.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 2.7, 0.18)
+mesh = SubResource("G13")
+material_override = SubResource("Wear161514b")
+
+[node name="Eaves" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(0, 5.34, 0.02)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(9.34, 0.36, 3.35)
+mesh = SubResource("G15")
+material_override = SubResource("Wear0495e64")
+
+[node name="Tiles" type="MeshInstance3D" parent="MerchantHouses/House3"]
+position = Vector3(0, 5.6, 0.35)
+rotation = Vector3(0.23, 0, 0)
+scale = Vector3(9.35, 0.17, 3.15)
+mesh = SubResource("G17")
+
+[node name="House4" type="Node3D" parent="MerchantHouses"]
+position = Vector3(9, 0, -11.3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Facade" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(0, 2.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.92, 5, 2.8)
+mesh = SubResource("G23")
+material_override = SubResource("Wear09d9584")
+
+[node name="TimberStud" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(-4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud2" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(-2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud3" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud4" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="UpperBeam" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(0, 3.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.88, 0.23, 0.18)
+mesh = SubResource("G5")
+material_override = SubResource("Wear1665248")
+
+[node name="Window" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(-2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(-2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(-2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Window2" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel2" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion2" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Door" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(0, 1.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 2.7, 0.18)
+mesh = SubResource("G13")
+material_override = SubResource("Wear161514b")
+
+[node name="Eaves" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(0, 5.34, 0.02)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(9.34, 0.36, 3.35)
+mesh = SubResource("G15")
+material_override = SubResource("Wear0495e64")
+
+[node name="Tiles" type="MeshInstance3D" parent="MerchantHouses/House4"]
+position = Vector3(0, 5.6, 0.35)
+rotation = Vector3(0.23, 0, 0)
+scale = Vector3(9.35, 0.17, 3.15)
+mesh = SubResource("G17")
+
+[node name="House5" type="Node3D" parent="MerchantHouses"]
+position = Vector3(18, 0, -11.3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Facade" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(0, 2.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.92, 5, 2.8)
+mesh = SubResource("G25")
+material_override = SubResource("Wear0a49487")
+
+[node name="TimberStud" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(-4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud2" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(-2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud3" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(2.12, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="TimberStud4" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(4.3, 2.52, 1.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.18, 5, 0.16)
+mesh = SubResource("G3")
+material_override = SubResource("Wear1634e47")
+
+[node name="UpperBeam" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(0, 3.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(8.88, 0.23, 0.18)
+mesh = SubResource("G5")
+material_override = SubResource("Wear1665248")
+
+[node name="Window" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(-2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(-2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(-2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Window2" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(2.65, 3.88, 1.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 1.22, 0.19)
+mesh = SubResource("G7")
+
+[node name="WindowLintel2" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(2.65, 4.57, 1.54)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.7, 0.13, 0.2)
+mesh = SubResource("G9")
+material_override = SubResource("Wear1816e57")
+
+[node name="Mullion2" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(2.65, 3.92, 1.6)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.09, 1.15, 0.11)
+mesh = SubResource("G11")
+material_override = SubResource("Wear1b9a384")
+
+[node name="Door" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(0, 1.35, 1.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 2.7, 0.18)
+mesh = SubResource("G13")
+material_override = SubResource("Wear161514b")
+
+[node name="Eaves" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(0, 5.34, 0.02)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(9.34, 0.36, 3.35)
+mesh = SubResource("G15")
+material_override = SubResource("Wear0495e64")
+
+[node name="Tiles" type="MeshInstance3D" parent="MerchantHouses/House5"]
+position = Vector3(0, 5.6, 0.35)
+rotation = Vector3(0.23, 0, 0)
+scale = Vector3(9.35, 0.17, 3.15)
+mesh = SubResource("G17")
+
+[node name="Fishmonger" type="Node3D" parent="."]
+position = Vector3(-13.2, 0, -8.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Post" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post2" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post3" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post4" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Counter" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0, 1.04, 0.49)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.75, 0.19, 1.72)
+mesh = SubResource("G29")
+material_override = SubResource("Wear1927456")
+
+[node name="Skirt" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0, 0.62, 1.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.5, 0.73, 0.17)
+mesh = SubResource("G31")
+material_override = SubResource("Wear1786149")
+
+[node name="Canvas" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G33")
+material_override = SubResource("Wear2397873")
+
+[node name="Valance" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G34")
+material_override = SubResource("Wear2397873")
+
+[node name="Canvas2" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance2" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas3" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G33")
+material_override = SubResource("Wear2397873")
+
+[node name="Valance3" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G34")
+material_override = SubResource("Wear2397873")
+
+[node name="Canvas4" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance4" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas5" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G33")
+material_override = SubResource("Wear2397873")
+
+[node name="Valance5" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G34")
+material_override = SubResource("Wear2397873")
+
+[node name="Canvas6" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance6" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas7" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G33")
+material_override = SubResource("Wear2397873")
+
+[node name="Valance7" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G34")
+material_override = SubResource("Wear2397873")
+
+[node name="Canvas8" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance8" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas9" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G33")
+material_override = SubResource("Wear2397873")
+
+[node name="Valance9" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G34")
+material_override = SubResource("Wear2397873")
+
+[node name="Tray" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G41")
+
+[node name="Goods2" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G43")
+
+[node name="Goods3" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G41")
+
+[node name="Tray2" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods4" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G43")
+
+[node name="Goods5" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G41")
+
+[node name="Goods6" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(-0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G43")
+
+[node name="Tray3" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods7" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G41")
+
+[node name="Goods8" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G43")
+
+[node name="Goods9" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G41")
+
+[node name="Tray4" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods10" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G43")
+
+[node name="Goods11" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G41")
+
+[node name="Goods12" type="MeshInstance3D" parent="Fishmonger"]
+position = Vector3(2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G43")
+
+[node name="Spices" type="Node3D" parent="."]
+position = Vector3(-5.05, 0, -8.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Post" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post2" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post3" type="MeshInstance3D" parent="Spices"]
+position = Vector3(2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post4" type="MeshInstance3D" parent="Spices"]
+position = Vector3(2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Counter" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0, 1.04, 0.49)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.75, 0.19, 1.72)
+mesh = SubResource("G29")
+material_override = SubResource("Wear1927456")
+
+[node name="Skirt" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0, 0.62, 1.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.5, 0.73, 0.17)
+mesh = SubResource("G31")
+material_override = SubResource("Wear1786149")
+
+[node name="Canvas" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G45")
+material_override = SubResource("Wear2995146")
+
+[node name="Valance" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G46")
+material_override = SubResource("Wear2995146")
+
+[node name="Canvas2" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance2" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas3" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G45")
+material_override = SubResource("Wear2995146")
+
+[node name="Valance3" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G46")
+material_override = SubResource("Wear2995146")
+
+[node name="Canvas4" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance4" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas5" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G45")
+material_override = SubResource("Wear2995146")
+
+[node name="Valance5" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G46")
+material_override = SubResource("Wear2995146")
+
+[node name="Canvas6" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance6" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas7" type="MeshInstance3D" parent="Spices"]
+position = Vector3(1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G45")
+material_override = SubResource("Wear2995146")
+
+[node name="Valance7" type="MeshInstance3D" parent="Spices"]
+position = Vector3(1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G46")
+material_override = SubResource("Wear2995146")
+
+[node name="Canvas8" type="MeshInstance3D" parent="Spices"]
+position = Vector3(1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance8" type="MeshInstance3D" parent="Spices"]
+position = Vector3(1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas9" type="MeshInstance3D" parent="Spices"]
+position = Vector3(2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G45")
+material_override = SubResource("Wear2995146")
+
+[node name="Valance9" type="MeshInstance3D" parent="Spices"]
+position = Vector3(2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G46")
+material_override = SubResource("Wear2995146")
+
+[node name="Tray" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G48")
+
+[node name="Goods2" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G50")
+
+[node name="Goods3" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G48")
+
+[node name="Tray2" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods4" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G50")
+
+[node name="Goods5" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G48")
+
+[node name="Goods6" type="MeshInstance3D" parent="Spices"]
+position = Vector3(-0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G50")
+
+[node name="Tray3" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods7" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G48")
+
+[node name="Goods8" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G50")
+
+[node name="Goods9" type="MeshInstance3D" parent="Spices"]
+position = Vector3(0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G48")
+
+[node name="Tray4" type="MeshInstance3D" parent="Spices"]
+position = Vector3(1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods10" type="MeshInstance3D" parent="Spices"]
+position = Vector3(1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G50")
+
+[node name="Goods11" type="MeshInstance3D" parent="Spices"]
+position = Vector3(1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G48")
+
+[node name="Goods12" type="MeshInstance3D" parent="Spices"]
+position = Vector3(2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G50")
+
+[node name="Dyer" type="Node3D" parent="."]
+position = Vector3(5.1, 0, -8.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Post" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post2" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post3" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post4" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Counter" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0, 1.04, 0.49)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.75, 0.19, 1.72)
+mesh = SubResource("G29")
+material_override = SubResource("Wear1927456")
+
+[node name="Skirt" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0, 0.62, 1.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.5, 0.73, 0.17)
+mesh = SubResource("G31")
+material_override = SubResource("Wear1786149")
+
+[node name="Canvas" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G52")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Valance" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G53")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Canvas2" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance2" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas3" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G52")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Valance3" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G53")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Canvas4" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance4" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas5" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G52")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Valance5" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G53")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Canvas6" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance6" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas7" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G52")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Valance7" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G53")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Canvas8" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance8" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas9" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G52")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Valance9" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G53")
+material_override = SubResource("Wear2496b8a")
+
+[node name="Tray" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G55")
+
+[node name="Goods2" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G57")
+
+[node name="Goods3" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G55")
+
+[node name="Tray2" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods4" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G57")
+
+[node name="Goods5" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G55")
+
+[node name="Goods6" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(-0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G57")
+
+[node name="Tray3" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods7" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G55")
+
+[node name="Goods8" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G57")
+
+[node name="Goods9" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G55")
+
+[node name="Tray4" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods10" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G57")
+
+[node name="Goods11" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G55")
+
+[node name="Goods12" type="MeshInstance3D" parent="Dyer"]
+position = Vector3(2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G57")
+
+[node name="Orchard" type="Node3D" parent="."]
+position = Vector3(13.5, 0, -8.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Post" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post2" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post3" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(2.78, 1.63, -0.75)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Post4" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(2.78, 1.63, 1.23)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.13, 3.25, 0.13)
+mesh = SubResource("G27")
+material_override = SubResource("Wear17d5f46")
+
+[node name="Counter" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0, 1.04, 0.49)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.75, 0.19, 1.72)
+mesh = SubResource("G29")
+material_override = SubResource("Wear1927456")
+
+[node name="Skirt" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0, 0.62, 1.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.5, 0.73, 0.17)
+mesh = SubResource("G31")
+material_override = SubResource("Wear1786149")
+
+[node name="Canvas" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G59")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Valance" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G60")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Canvas2" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance2" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas3" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G59")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Valance3" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G60")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Canvas4" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance4" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas5" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G59")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Valance5" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G60")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Canvas6" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0.66, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance6" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0.66, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas7" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(1.32, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G59")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Valance7" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(1.32, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G60")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Canvas8" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(1.98, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G36")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Valance8" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(1.98, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G37")
+material_override = SubResource("Wear2d5bd94")
+
+[node name="Canvas9" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(2.64, 3.25, 0.17)
+rotation = Vector3(0.19, 0, 0)
+scale = Vector3(0.661, 0.095, 2.97)
+mesh = SubResource("G59")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Valance9" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(2.64, 2.82, 1.63)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 0.45, 0.13)
+mesh = SubResource("G60")
+material_override = SubResource("Wear2a9753e")
+
+[node name="Tray" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G62")
+
+[node name="Goods2" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G64")
+
+[node name="Goods3" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G62")
+
+[node name="Tray2" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods4" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G64")
+
+[node name="Goods5" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G62")
+
+[node name="Goods6" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(-0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G64")
+
+[node name="Tray3" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0.58, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods7" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0.32, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G62")
+
+[node name="Goods8" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0.58, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G64")
+
+[node name="Goods9" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(0.84, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G62")
+
+[node name="Tray4" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(1.74, 1.21, 0.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.99, 0.2, 0.73)
+mesh = SubResource("G39")
+material_override = SubResource("Wear1a58a64")
+
+[node name="Goods10" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(1.48, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G64")
+
+[node name="Goods11" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(1.74, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G62")
+
+[node name="Goods12" type="MeshInstance3D" parent="Orchard"]
+position = Vector3(2, 1.41, 0.7)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.32, 0.34)
+mesh = SubResource("G64")
+
+[node name="CornerGoods" type="Node3D" parent="."]
+position = Vector3(-19.3, 0, 11.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="ShippingCrate" type="MeshInstance3D" parent="CornerGoods"]
+position = Vector3(0, 0.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.43, 0.81, 1.19)
+mesh = SubResource("G66")
+material_override = SubResource("Wear19c7955")
+
+[node name="IronBand" type="MeshInstance3D" parent="CornerGoods"]
+position = Vector3(-0.58, 0.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="IronBand2" type="MeshInstance3D" parent="CornerGoods"]
+position = Vector3(0.58, 0.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="ShippingCrate2" type="MeshInstance3D" parent="CornerGoods"]
+position = Vector3(0, 1.21, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.43, 0.81, 1.19)
+mesh = SubResource("G66")
+material_override = SubResource("Wear19c7955")
+
+[node name="IronBand3" type="MeshInstance3D" parent="CornerGoods"]
+position = Vector3(-0.58, 1.21, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="IronBand4" type="MeshInstance3D" parent="CornerGoods"]
+position = Vector3(0.58, 1.21, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="Jar" type="MeshInstance3D" parent="CornerGoods"]
+position = Vector3(0.99, 0.43, 0.2)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.83, 0.86, 0.83)
+mesh = SubResource("G70")
+
+[node name="CornerGoods2" type="Node3D" parent="."]
+position = Vector3(19.3, 0, 11.65)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="ShippingCrate" type="MeshInstance3D" parent="CornerGoods2"]
+position = Vector3(0, 0.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.43, 0.81, 1.19)
+mesh = SubResource("G66")
+material_override = SubResource("Wear19c7955")
+
+[node name="IronBand" type="MeshInstance3D" parent="CornerGoods2"]
+position = Vector3(-0.58, 0.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="IronBand2" type="MeshInstance3D" parent="CornerGoods2"]
+position = Vector3(0.58, 0.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="ShippingCrate2" type="MeshInstance3D" parent="CornerGoods2"]
+position = Vector3(0, 1.21, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.43, 0.81, 1.19)
+mesh = SubResource("G66")
+material_override = SubResource("Wear19c7955")
+
+[node name="IronBand3" type="MeshInstance3D" parent="CornerGoods2"]
+position = Vector3(-0.58, 1.21, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="IronBand4" type="MeshInstance3D" parent="CornerGoods2"]
+position = Vector3(0.58, 1.21, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 0.82, 1.2)
+mesh = SubResource("G68")
+material_override = SubResource("Wear356615f")
+
+[node name="Jar" type="MeshInstance3D" parent="CornerGoods2"]
+position = Vector3(-0.99, 0.43, 0.2)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.83, 0.86, 0.83)
+mesh = SubResource("G70")
+
+[node name="BuntingLine" type="MeshInstance3D" parent="."]
+position = Vector3(-18.875, 5.14353, -6.9)
+rotation = Vector3(1.63177, 1.5708, 0)
+scale = Vector3(0.05, 1.85344, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant" type="MeshInstance3D" parent="."]
+position = Vector3(-19.3, 4.88, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")
+
+[node name="BuntingLine2" type="MeshInstance3D" parent="."]
+position = Vector3(-17.025, 4.93726, -6.9)
+rotation = Vector3(1.73134, 1.5708, 0)
+scale = Vector3(0.05, 1.8741, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant2" type="MeshInstance3D" parent="."]
+position = Vector3(-17.45, 4.76706, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G76")
+material_override = SubResource("Wear2497b79")
+
+[node name="BuntingLine3" type="MeshInstance3D" parent="."]
+position = Vector3(-15.175, 4.59642, -6.9)
+rotation = Vector3(1.77448, 1.5708, 0)
+scale = Vector3(0.05, 1.88905, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant3" type="MeshInstance3D" parent="."]
+position = Vector3(-15.6, 4.46747, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G78")
+material_override = SubResource("Wear29d514a")
+
+[node name="BuntingLine4" type="MeshInstance3D" parent="."]
+position = Vector3(-13.325, 4.23944, -6.9)
+rotation = Vector3(1.74828, 1.5708, 0)
+scale = Vector3(0.05, 1.87953, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant4" type="MeshInstance3D" parent="."]
+position = Vector3(-13.75, 4.08536, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")
+
+[node name="BuntingLine5" type="MeshInstance3D" parent="."]
+position = Vector3(-11.475, 3.99039, -6.9)
+rotation = Vector3(1.66042, 1.5708, 0)
+scale = Vector3(0.05, 1.85746, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant5" type="MeshInstance3D" parent="."]
+position = Vector3(-11.9, 3.75352, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G76")
+material_override = SubResource("Wear2497b79")
+
+[node name="BuntingLine6" type="MeshInstance3D" parent="."]
+position = Vector3(-9.625, 3.93582, -6.9)
+rotation = Vector3(1.53994, 1.5708, 0)
+scale = Vector3(0.05, 1.85088, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant6" type="MeshInstance3D" parent="."]
+position = Vector3(-10.05, 3.58726, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G78")
+material_override = SubResource("Wear29d514a")
+
+[node name="BuntingLine7" type="MeshInstance3D" parent="."]
+position = Vector3(-7.775, 4.09469, -6.9)
+rotation = Vector3(1.43084, 1.5708, 0)
+scale = Vector3(0.05, 1.86827, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant7" type="MeshInstance3D" parent="."]
+position = Vector3(-8.2, 3.64437, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")
+
+[node name="BuntingLine8" type="MeshInstance3D" parent="."]
+position = Vector3(-5.925, 4.41179, -6.9)
+rotation = Vector3(1.37154, 1.5708, 0)
+scale = Vector3(0.05, 1.88734, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant8" type="MeshInstance3D" parent="."]
+position = Vector3(-6.35, 3.905, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G76")
+material_override = SubResource("Wear2497b79")
+
+[node name="BuntingLine9" type="MeshInstance3D" parent="."]
+position = Vector3(-4.075, 4.77692, -6.9)
+rotation = Vector3(1.38033, 1.5708, 0)
+scale = Vector3(0.05, 1.88407, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant9" type="MeshInstance3D" parent="."]
+position = Vector3(-4.5, 4.27857, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G78")
+material_override = SubResource("Wear29d514a")
+
+[node name="BuntingLine10" type="MeshInstance3D" parent="."]
+position = Vector3(-2.225, 5.0632, -6.9)
+rotation = Vector3(1.45464, 1.5708, 0)
+scale = Vector3(0.05, 1.86255, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant10" type="MeshInstance3D" parent="."]
+position = Vector3(-2.65, 4.63527, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")
+
+[node name="BuntingLine11" type="MeshInstance3D" parent="."]
+position = Vector3(-0.375, 5.17112, -6.9)
+rotation = Vector3(1.5708, 1.5708, 0)
+scale = Vector3(0.05, 1.85, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant11" type="MeshInstance3D" parent="."]
+position = Vector3(-0.8, 4.85112, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G76")
+material_override = SubResource("Wear2497b79")
+
+[node name="BuntingLine12" type="MeshInstance3D" parent="."]
+position = Vector3(1.475, 5.0632, -6.9)
+rotation = Vector3(1.68695, 1.5708, 0)
+scale = Vector3(0.05, 1.86255, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant12" type="MeshInstance3D" parent="."]
+position = Vector3(1.05, 4.85112, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G78")
+material_override = SubResource("Wear29d514a")
+
+[node name="BuntingLine13" type="MeshInstance3D" parent="."]
+position = Vector3(3.325, 4.77692, -6.9)
+rotation = Vector3(1.76127, 1.5708, 0)
+scale = Vector3(0.05, 1.88407, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant13" type="MeshInstance3D" parent="."]
+position = Vector3(2.9, 4.63527, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")
+
+[node name="BuntingLine14" type="MeshInstance3D" parent="."]
+position = Vector3(5.175, 4.41179, -6.9)
+rotation = Vector3(1.77005, 1.5708, 0)
+scale = Vector3(0.05, 1.88734, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant14" type="MeshInstance3D" parent="."]
+position = Vector3(4.75, 4.27857, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G76")
+material_override = SubResource("Wear2497b79")
+
+[node name="BuntingLine15" type="MeshInstance3D" parent="."]
+position = Vector3(7.025, 4.09469, -6.9)
+rotation = Vector3(1.71076, 1.5708, 0)
+scale = Vector3(0.05, 1.86827, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant15" type="MeshInstance3D" parent="."]
+position = Vector3(6.6, 3.905, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G78")
+material_override = SubResource("Wear29d514a")
+
+[node name="BuntingLine16" type="MeshInstance3D" parent="."]
+position = Vector3(8.875, 3.93582, -6.9)
+rotation = Vector3(1.60166, 1.5708, 0)
+scale = Vector3(0.05, 1.85088, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant16" type="MeshInstance3D" parent="."]
+position = Vector3(8.45, 3.64437, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")
+
+[node name="BuntingLine17" type="MeshInstance3D" parent="."]
+position = Vector3(10.725, 3.99039, -6.9)
+rotation = Vector3(1.48117, 1.5708, 0)
+scale = Vector3(0.05, 1.85746, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant17" type="MeshInstance3D" parent="."]
+position = Vector3(10.3, 3.58726, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G76")
+material_override = SubResource("Wear2497b79")
+
+[node name="BuntingLine18" type="MeshInstance3D" parent="."]
+position = Vector3(12.575, 4.23944, -6.9)
+rotation = Vector3(1.39331, 1.5708, 0)
+scale = Vector3(0.05, 1.87953, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant18" type="MeshInstance3D" parent="."]
+position = Vector3(12.15, 3.75352, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G78")
+material_override = SubResource("Wear29d514a")
+
+[node name="BuntingLine19" type="MeshInstance3D" parent="."]
+position = Vector3(14.425, 4.59642, -6.9)
+rotation = Vector3(1.36711, 1.5708, 0)
+scale = Vector3(0.05, 1.88905, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant19" type="MeshInstance3D" parent="."]
+position = Vector3(14, 4.08536, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")
+
+[node name="BuntingLine20" type="MeshInstance3D" parent="."]
+position = Vector3(16.275, 4.93726, -6.9)
+rotation = Vector3(1.41025, 1.5708, 0)
+scale = Vector3(0.05, 1.8741, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant20" type="MeshInstance3D" parent="."]
+position = Vector3(15.85, 4.46747, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G76")
+material_override = SubResource("Wear2497b79")
+
+[node name="BuntingLine21" type="MeshInstance3D" parent="."]
+position = Vector3(18.125, 5.14353, -6.9)
+rotation = Vector3(1.50982, 1.5708, 0)
+scale = Vector3(0.05, 1.85344, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant21" type="MeshInstance3D" parent="."]
+position = Vector3(17.7, 4.76706, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G78")
+material_override = SubResource("Wear29d514a")
+
+[node name="BuntingLine22" type="MeshInstance3D" parent="."]
+position = Vector3(19.975, 5.14353, -6.9)
+rotation = Vector3(1.63177, 1.5708, 0)
+scale = Vector3(0.05, 1.85344, 0.05)
+mesh = SubResource("G72")
+
+[node name="Pennant22" type="MeshInstance3D" parent="."]
+position = Vector3(19.55, 4.88, -6.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.61, 0.57, 0.06)
+mesh = SubResource("G74")
+material_override = SubResource("Wear2b68243")

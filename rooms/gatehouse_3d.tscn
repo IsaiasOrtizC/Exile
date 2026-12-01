@@ -1,0 +1,3493 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://rooms/cut_stone.gdshader" id="stone_shader"]
+
+[ext_resource type="Shader" path="res://rooms/weathered_surface.gdshader" id="SurfaceWeather"]
+
+[ext_resource type="Texture2D" path="res://rooms/masonry_grain.png" id="MicroRelief"]
+
+[ext_resource type="Shader" path="res://rooms/brazier.gdshader" id="TorchShader"]
+
+[ext_resource type="Script" path="res://rooms/brazier.gd" id="TorchMotion"]
+
+[ext_resource type="Shader" path="res://rooms/seal.gdshader" id="SealShader"]
+
+[ext_resource type="ArrayMesh" path="res://rooms/dressed_block.obj" id="DressedBlock"]
+
+[ext_resource type="PackedScene" path="res://rooms/tower_details.tscn" id="TowerTrim"]
+
+[sub_resource type="ShaderMaterial" id="CutStone"]
+shader = ExtResource("stone_shader")
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="StandardMaterial3D" id="M303e480"]
+albedo_color = Color(0.02956, 0.04817, 0.0648, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G1"]
+size = Vector3(1, 1, 1)
+material = SubResource("M303e480")
+
+[sub_resource type="StandardMaterial3D" id="M50616c0"]
+albedo_color = Color(0.08022, 0.11954, 0.14996, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G3"]
+size = Vector3(1, 1, 1)
+material = SubResource("M50616c0")
+
+[sub_resource type="StandardMaterial3D" id="M5365720"]
+albedo_color = Color(0.0865, 0.13014, 0.16827, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G5"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5365720")
+
+[sub_resource type="StandardMaterial3D" id="M5868750"]
+albedo_color = Color(0.09759, 0.13843, 0.17789, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G7"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5868750")
+
+[sub_resource type="StandardMaterial3D" id="M596b780"]
+albedo_color = Color(0.0999, 0.14703, 0.18782, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G9"]
+size = Vector3(1, 1, 1)
+material = SubResource("M596b780")
+
+[sub_resource type="StandardMaterial3D" id="M5c6c770"]
+albedo_color = Color(0.10702, 0.14996, 0.18447, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G11"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5c6c770")
+
+[sub_resource type="StandardMaterial3D" id="M5667750"]
+albedo_color = Color(0.09306, 0.13563, 0.17789, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G13"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5667750")
+
+[sub_resource type="StandardMaterial3D" id="M63717a0"]
+albedo_color = Color(0.12477, 0.16513, 0.19462, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G15"]
+size = Vector3(1, 1, 1)
+material = SubResource("M63717a0")
+
+[sub_resource type="StandardMaterial3D" id="M3b4b580"]
+albedo_color = Color(0.04374, 0.07036, 0.09759, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G17"]
+size = Vector3(1, 1, 1)
+material = SubResource("M3b4b580")
+
+[sub_resource type="StandardMaterial3D" id="M93835e0"]
+albedo_color = Color(0.29177, 0.22697, 0.11193, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G19"]
+size = Vector3(1, 1, 1)
+material = SubResource("M93835e0")
+
+[sub_resource type="StandardMaterial3D" id="M343f500"]
+albedo_color = Color(0.03434, 0.04971, 0.08022, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G21"]
+size = Vector3(1, 1, 1)
+material = SubResource("M343f500")
+
+[sub_resource type="StandardMaterial3D" id="M5361710"]
+albedo_color = Color(0.0865, 0.11954, 0.16513, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G23"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5361710")
+
+[sub_resource type="StandardMaterial3D" id="M4958690"]
+albedo_color = Color(0.06663, 0.09759, 0.14126, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G25"]
+size = Vector3(1, 1, 1)
+material = SubResource("M4958690")
+
+[sub_resource type="StandardMaterial3D" id="M5260710"]
+albedo_color = Color(0.08438, 0.11697, 0.16513, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G27"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5260710")
+
+[sub_resource type="StandardMaterial3D" id="M4b59670"]
+albedo_color = Color(0.07036, 0.0999, 0.13563, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G29"]
+size = Vector3(1, 1, 1)
+material = SubResource("M4b59670")
+
+[sub_resource type="StandardMaterial3D" id="M6673830"]
+albedo_color = Color(0.13287, 0.17144, 0.22697, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G31"]
+size = Vector3(1, 1, 1)
+material = SubResource("M6673830")
+
+[sub_resource type="StandardMaterial3D" id="M5867790"]
+albedo_color = Color(0.09759, 0.13563, 0.1912, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G33"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5867790")
+
+[sub_resource type="StandardMaterial3D" id="M6270800"]
+albedo_color = Color(0.12214, 0.16203, 0.21586, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G35"]
+size = Vector3(1, 1, 1)
+material = SubResource("M6270800")
+
+[sub_resource type="StandardMaterial3D" id="M5664730"]
+albedo_color = Color(0.09306, 0.12744, 0.17144, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G37"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5664730")
+
+[sub_resource type="StandardMaterial3D" id="M76818b0"]
+albedo_color = Color(0.18116, 0.21953, 0.25818, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G39"]
+size = Vector3(1, 1, 1)
+material = SubResource("M76818b0")
+
+[sub_resource type="StandardMaterial3D" id="M151e2a0"]
+albedo_color = Color(0.0075, 0.01298, 0.02315, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G41"]
+size = Vector3(1, 1, 1)
+material = SubResource("M151e2a0")
+
+[sub_resource type="StandardMaterial3D" id="M5660680"]
+albedo_color = Color(0.09306, 0.11697, 0.13843, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G43"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("M5660680")
+
+[sub_resource type="StandardMaterial3D" id="M696d6e0"]
+albedo_color = Color(0.14126, 0.15293, 0.15593, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G45"]
+size = Vector3(1, 1, 1)
+material = SubResource("M696d6e0")
+
+[sub_resource type="StandardMaterial3D" id="Ma298830"]
+albedo_color = Color(0.36131, 0.31399, 0.22697, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G47"]
+size = Vector3(1, 1, 1)
+material = SubResource("Ma298830")
+
+[sub_resource type="StandardMaterial3D" id="M91897c0"]
+albedo_color = Color(0.28315, 0.25016, 0.20156, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G49"]
+size = Vector3(1, 1, 1)
+material = SubResource("M91897c0")
+
+[sub_resource type="StandardMaterial3D" id="M938d820"]
+albedo_color = Color(0.29177, 0.26636, 0.22323, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G51"]
+size = Vector3(1, 1, 1)
+material = SubResource("M938d820")
+
+[sub_resource type="StandardMaterial3D" id="Mb3a68a0"]
+albedo_color = Color(0.45079, 0.38133, 0.25415, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G53"]
+size = Vector3(1, 1, 1)
+material = SubResource("Mb3a68a0")
+
+[sub_resource type="StandardMaterial3D" id="Mc2ad870"]
+albedo_color = Color(0.53948, 0.41789, 0.24228, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G55"]
+size = Vector3(1, 1, 1)
+material = SubResource("Mc2ad870")
+
+[sub_resource type="StandardMaterial3D" id="M6976840"]
+albedo_color = Color(0.14126, 0.18116, 0.23074, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G57"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.46
+bottom_radius = 0.5
+material = SubResource("M6976840")
+
+[sub_resource type="StandardMaterial3D" id="M5866750"]
+albedo_color = Color(0.09759, 0.13287, 0.17789, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G59"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.475
+bottom_radius = 0.5
+material = SubResource("M5866750")
+
+[sub_resource type="StandardMaterial3D" id="M78818a0"]
+albedo_color = Color(0.18782, 0.21953, 0.25415, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G61"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("M78818a0")
+
+[sub_resource type="StandardMaterial3D" id="M34434e0"]
+albedo_color = Color(0.03434, 0.05613, 0.07619, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G63"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.42
+material = SubResource("M34434e0")
+
+[sub_resource type="StandardMaterial3D" id="M38646d0"]
+albedo_color = Color(0.03955, 0.12744, 0.15293, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G65"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.045
+bottom_radius = 0.5
+material = SubResource("M38646d0")
+
+[sub_resource type="StandardMaterial3D" id="Mbc9a660"]
+albedo_color = Color(0.50289, 0.32314, 0.13287, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G67"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.025
+bottom_radius = 0.5
+material = SubResource("Mbc9a660")
+
+[sub_resource type="StandardMaterial3D" id="Mb29c710"]
+albedo_color = Color(0.4452, 0.33245, 0.16513, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G69"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Mb29c710")
+
+[sub_resource type="StandardMaterial3D" id="M853e450"]
+albedo_color = Color(0.23455, 0.04817, 0.05951, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G71"]
+size = Vector3(1, 1, 1)
+material = SubResource("M853e450")
+
+[sub_resource type="CylinderMesh" id="G72"]
+radial_segments = 4
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.01
+material = SubResource("M853e450")
+
+[sub_resource type="StandardMaterial3D" id="Me2bd780"]
+albedo_color = Color(0.76052, 0.50888, 0.18782, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G74"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Me2bd780")
+
+[sub_resource type="BoxMesh" id="G75"]
+size = Vector3(1, 1, 1)
+material = SubResource("Me2bd780")
+
+[sub_resource type="StandardMaterial3D" id="Ma79b7e0"]
+albedo_color = Color(0.38643, 0.32778, 0.20864, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G77"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Ma79b7e0")
+
+[sub_resource type="StandardMaterial3D" id="Mc5ad7f0"]
+albedo_color = Color(0.55834, 0.41789, 0.21223, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G79"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("Mc5ad7f0")
+
+[sub_resource type="StandardMaterial3D" id="M6069760"]
+albedo_color = Color(0.11697, 0.14126, 0.18116, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G81"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.4
+bottom_radius = 0.5
+material = SubResource("M6069760")
+
+[sub_resource type="StandardMaterial3D" id="M5b5a550"]
+albedo_color = Color(0.10462, 0.10224, 0.09084, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G83"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.4
+bottom_radius = 0.5
+material = SubResource("M5b5a550")
+
+[sub_resource type="StandardMaterial3D" id="Ma2784f0"]
+albedo_color = Color(0.36131, 0.18782, 0.07819, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G85"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.22
+material = SubResource("Ma2784f0")
+
+[sub_resource type="StandardMaterial3D" id="Mff9a431_55"]
+albedo_color = Color(1, 0.32314, 0.05613, 1)
+roughness = 0.83
+emission_enabled = true
+emission = Color(1, 0.32314, 0.05613, 1)
+emission_energy_multiplier = 1.55
+
+[sub_resource type="CylinderMesh" id="G87"]
+radial_segments = 5
+rings = 0
+height = 1.0
+top_radius = 0.01
+bottom_radius = 0.5
+material = SubResource("Mff9a431_55")
+
+[sub_resource type="StandardMaterial3D" id="Mffde871_7"]
+albedo_color = Color(1, 0.73046, 0.24228, 1)
+roughness = 0.83
+emission_enabled = true
+emission = Color(1, 0.73046, 0.24228, 1)
+emission_energy_multiplier = 1.7
+
+[sub_resource type="CylinderMesh" id="G89"]
+radial_segments = 6
+rings = 0
+height = 1.0
+top_radius = 0.01
+bottom_radius = 0.5
+material = SubResource("Mffde871_7")
+
+[sub_resource type="StandardMaterial3D" id="M7964480"]
+albedo_color = Color(0.1912, 0.12744, 0.0648, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G91"]
+radial_segments = 10
+rings = 0
+height = 1.0
+top_radius = 0.43
+bottom_radius = 0.46
+material = SubResource("M7964480")
+
+[sub_resource type="StandardMaterial3D" id="M454a4e0"]
+albedo_color = Color(0.05951, 0.06848, 0.07619, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G93"]
+radial_segments = 10
+rings = 0
+height = 1.0
+top_radius = 0.47
+bottom_radius = 0.47
+material = SubResource("M454a4e0")
+
+[sub_resource type="StandardMaterial3D" id="M727d810"]
+albedo_color = Color(0.16827, 0.20508, 0.21953, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G95"]
+size = Vector3(1, 1, 1)
+material = SubResource("M727d810")
+
+[sub_resource type="ShaderMaterial" id="Wear0343f50"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.2243, 0.2588, 0.3122, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0536171"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3523, 0.3962, 0.4465, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0495869"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3124, 0.3595, 0.4129, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0526071"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3485, 0.3925, 0.4459, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear04b5967"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3190, 0.3630, 0.4069, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0667383"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.4291, 0.4700, 0.5202, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0586779"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3739, 0.4210, 0.4775, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0627080"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.4134, 0.4574, 0.5077, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0566473"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3642, 0.4082, 0.4553, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear076818b"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.4913, 0.5258, 0.5572, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear3566068"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 3
+shader_parameter/base_tint = Color(0.3595, 0.3909, 0.4160, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear3696d6e"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 3
+shader_parameter/base_tint = Color(0.4310, 0.4436, 0.4468, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0a29883"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.6479, 0.6165, 0.5505, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear091897c"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.5823, 0.5572, 0.5164, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0938d82"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.5923, 0.5735, 0.5390, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0b3a68a"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.7132, 0.6723, 0.5844, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0c2ad87"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.7662, 0.7003, 0.5809, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0697684"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.4407, 0.4816, 0.5255, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0586675"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3723, 0.4163, 0.4634, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear078818a"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.4979, 0.5261, 0.5544, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear034434e"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.2249, 0.2720, 0.3065, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1b29c71"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.6988, 0.6297, 0.4946, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear2853e45"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 2
+shader_parameter/base_tint = Color(0.4473, 0.2479, 0.2676, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear05b5a55"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.3689, 0.3658, 0.3501, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear3a2784f"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 3
+shader_parameter/base_tint = Color(0.6216, 0.4897, 0.3610, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear1796448"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 1
+shader_parameter/base_tint = Color(0.4716, 0.4057, 0.3177, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear3454a4e"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 3
+shader_parameter/base_tint = Color(0.2858, 0.3015, 0.3141, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="Wear0727d81"]
+shader = ExtResource("SurfaceWeather")
+shader_parameter/kind = 0
+shader_parameter/base_tint = Color(0.4731, 0.5076, 0.5202, 1)
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="ShaderMaterial" id="FireMaterial"]
+shader = ExtResource("TorchShader")
+
+[sub_resource type="QuadMesh" id="LivingFire"]
+size = Vector2(1.38, 2.4)
+material = SubResource("FireMaterial")
+
+[sub_resource type="ShaderMaterial" id="SealMaterial"]
+shader = ExtResource("SealShader")
+shader_parameter/detail_map = ExtResource("MicroRelief")
+
+[sub_resource type="PlaneMesh" id="SealPlate"]
+size = Vector2(6, 6)
+material = SubResource("SealMaterial")
+
+[node name="Gatehouse" type="Node3D"]
+
+
+[node name="Paving" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="CrownGate" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.83, 1)
+
+[node name="CurtainWall" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.83, 1)
+
+[node name="YardDetails" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Foundation" type="MeshInstance3D" parent="Paving"]
+position = Vector3(0, -0.49, 2)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(43, 0.92, 27)
+mesh = SubResource("G1")
+
+[node name="Paver" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-19.89266, -0.05828, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.64769, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver2" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-17.09782, -0.05044, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.85199, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver3" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-14.12991, -0.0458, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.99385, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver4" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-10.98441, -0.04881, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.20715, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver5" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-8.21546, -0.05208, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.24073, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver6" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-5.52345, -0.04492, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.0533, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver7" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-2.25745, -0.04962, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.3887, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver8" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(0.95947, -0.05102, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.95514, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver9" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(3.57468, -0.05619, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.18528, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver10" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(5.90533, -0.05275, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.38604, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver11" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(8.59968, -0.05441, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.91266, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver12" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(11.62988, -0.05847, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.05774, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver13" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(14.28541, -0.05425, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.16331, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver14" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(16.9163, -0.05373, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.00846, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver15" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(19.53805, -0.05573, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14505, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver16" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(21.7333, -0.05772, -9.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.15544, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver17" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-19.3262, -0.05265, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14899, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver18" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-16.5873, -0.04545, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.2388, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver19" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-13.41749, -0.05375, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.01083, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver20" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-10.72126, -0.0498, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.29163, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver21" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-8.49479, -0.04416, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.0713, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver22" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-6.07588, -0.04452, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.67651, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver23" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-3.02541, -0.05059, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.33443, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver24" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(0.10591, -0.05951, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.83822, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver25" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(3.12261, -0.05, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.10518, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver26" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(6.4465, -0.05647, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.45261, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver27" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(9.89829, -0.05871, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.36098, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver28" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(12.87289, -0.04963, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.49822, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver29" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(15.33611, -0.05294, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.33821, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver30" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(18.37416, -0.0489, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.6479, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver31" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(21.98607, -0.05208, -7.26)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.48593, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver32" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-19.50483, -0.0572, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.66124, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver33" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-16.3368, -0.04682, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.58482, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver34" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-13.83557, -0.0544, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.32765, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver35" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-11.16857, -0.05843, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.91635, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver36" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-8.45481, -0.0491, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.42116, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver37" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-5.65492, -0.05523, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.08862, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver38" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-2.74596, -0.04741, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.63931, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver39" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(0.2121, -0.05867, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.18679, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver40" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(2.96732, -0.04638, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.23366, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver41" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(5.17079, -0.05205, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.08328, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver42" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(7.86756, -0.05064, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.22026, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver43" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(11.22301, -0.04552, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.40064, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver44" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(14.70925, -0.0555, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.48185, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver45" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(18.00261, -0.04849, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.01488, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver46" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(20.90291, -0.05423, -5.47)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.69572, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver47" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-20.87932, -0.04706, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.18138, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver48" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-18.21057, -0.05095, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.06611, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver49" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-15.57936, -0.05336, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.10633, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver50" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-13.3429, -0.05374, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.27659, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver51" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-10.54473, -0.04542, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.22976, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver52" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-7.25801, -0.04499, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25367, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver53" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-4.06523, -0.05314, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.04188, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver54" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-0.78529, -0.04836, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.428, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver55" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(2.37726, -0.05658, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.80711, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver56" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(4.88214, -0.04584, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.11265, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver57" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(7.6769, -0.0555, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.38687, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver58" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(10.6576, -0.05667, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.48453, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver59" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(13.72021, -0.04638, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.55068, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver60" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(16.71463, -0.04995, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.34816, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver61" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(19.28606, -0.04669, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.7047, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver62" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(22.09785, -0.0597, -3.68)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.82888, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver63" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-19.24624, -0.04951, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.53809, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver64" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-16.71537, -0.04504, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.43363, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver65" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-14.17668, -0.04669, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.55376, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver66" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-11.22936, -0.05799, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25087, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver67" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-8.35658, -0.04941, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.40469, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver68" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-5.99347, -0.05479, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.23154, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver69" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-3.32085, -0.05084, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.0237, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver70" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-0.38324, -0.05867, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.76153, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver71" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(2.88906, -0.04812, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.69306, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver72" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(6.07332, -0.04785, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.58546, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver73" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(9.15324, -0.0486, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.48439, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver74" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(12.76221, -0.0492, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.64355, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver75" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(15.88612, -0.05403, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.51429, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver76" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(18.62317, -0.04709, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.86982, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver77" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(21.6028, -0.05956, -1.89)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.99944, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver78" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-20.0209, -0.05706, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.51326, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver79" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-16.78877, -0.04883, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.86099, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver80" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-13.57179, -0.05677, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.48298, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver81" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-10.2475, -0.05715, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.07561, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver82" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-7.60738, -0.04707, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.11462, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver83" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-4.97098, -0.05638, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.06819, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver84" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-1.64422, -0.04707, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.49533, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver85" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(1.58924, -0.05527, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.88159, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver86" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(4.5378, -0.04828, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.92552, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver87" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(7.12811, -0.04809, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.16511, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver88" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(9.88898, -0.05171, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.26663, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver89" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(13.09445, -0.0579, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.05432, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver90" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(15.94275, -0.05722, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.55228, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver91" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(18.88471, -0.05059, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.24163, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver92" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(22.08892, -0.0539, -0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.0768, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver93" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-19.61368, -0.04694, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.08581, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver94" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-16.74667, -0.05602, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.55822, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver95" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-13.66787, -0.04712, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.50938, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver96" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-10.55484, -0.05456, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.62669, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver97" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-7.4248, -0.0576, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.54337, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver98" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-4.57159, -0.04642, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.07306, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver99" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-1.53262, -0.05332, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.91488, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver100" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(1.36095, -0.05844, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.78226, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver101" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(4.06417, -0.04743, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.53419, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver102" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(6.71741, -0.04611, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.68229, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver103" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(9.47641, -0.05453, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.74572, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver104" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(12.70095, -0.05599, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.61335, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver105" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(15.85569, -0.05755, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.60613, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver106" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(18.66756, -0.04746, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.92761, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver107" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(21.27237, -0.0461, 1.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.19202, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver108" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-20.24848, -0.04506, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.40521, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver109" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-17.39564, -0.0466, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.21047, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver110" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-14.56092, -0.04932, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.36897, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver111" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-10.9856, -0.04433, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.69168, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver112" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-7.96934, -0.04485, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.25085, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver113" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-5.03752, -0.05731, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.52279, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver114" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-2.15584, -0.04556, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.15057, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver115" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(0.72684, -0.05629, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.5248, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver116" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(4.25423, -0.04751, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.43997, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver117" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(7.79643, -0.05902, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.55442, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver118" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(10.72459, -0.05368, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.21191, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver119" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(13.72337, -0.05054, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.69564, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver120" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(17.03603, -0.04954, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.83968, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver121" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(20.03715, -0.04957, 3.48)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.07255, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver122" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-18.80251, -0.05716, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.58342, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver123" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-15.15618, -0.05809, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.61924, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver124" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-12.06249, -0.0524, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.47814, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver125" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-9.68785, -0.05372, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.18115, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver126" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-7.06683, -0.05613, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.97089, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver127" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-3.95199, -0.05537, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.16878, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver128" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-0.77726, -0.0508, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.09068, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver129" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(2.34774, -0.05042, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.06932, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver130" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(5.46199, -0.04785, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.06919, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver131" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(8.18663, -0.04516, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.29009, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver132" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(11.14559, -0.04906, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.53784, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver133" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(14.08073, -0.05465, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.24243, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver134" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(16.35813, -0.04954, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.22238, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver135" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(18.95032, -0.05106, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.872, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver136" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(21.67165, -0.05476, 5.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.48066, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver137" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-19.89762, -0.05244, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.40868, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver138" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-16.4857, -0.05249, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.32517, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver139" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-12.92846, -0.05203, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.69932, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver140" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-9.80955, -0.05725, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.44848, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver141" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-7.25516, -0.04442, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.57031, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver142" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-4.6623, -0.05426, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.52541, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver143" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-1.80768, -0.05365, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.09383, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver144" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(1.34499, -0.05983, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1215, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver145" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(4.76627, -0.04926, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.63105, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver146" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(7.90074, -0.04686, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.54789, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver147" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(10.35303, -0.05091, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.26669, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver148" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(12.96562, -0.05801, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.86848, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver149" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(16.00636, -0.05137, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.12301, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver150" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(19.17666, -0.0495, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.1276, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver151" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(22.26901, -0.04575, 7.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.96709, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver152" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-20.48396, -0.0502, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.1921, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver153" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-18.06978, -0.05193, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.54624, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver154" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-15.70408, -0.04588, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.09516, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver155" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-12.92715, -0.04419, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.36871, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver156" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-9.69838, -0.0495, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.99883, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver157" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-6.98614, -0.05429, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.33566, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver158" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-4.03689, -0.05754, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.47283, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver159" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-1.04864, -0.05802, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.41368, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver160" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(1.52005, -0.05121, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.63371, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver161" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(4.09108, -0.05381, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.41835, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver162" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(6.42352, -0.05514, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.15653, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver163" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(8.71398, -0.05371, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.33438, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver164" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(11.07749, -0.04869, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.30265, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver165" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(13.66464, -0.04882, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.78163, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver166" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(16.20331, -0.04542, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.20572, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver167" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(19.00745, -0.04974, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.31254, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver168" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(21.93168, -0.04436, 8.85)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.44592, 0.1, 1.753)
+mesh = SubResource("G9")
+
+[node name="Paver169" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-20.59112, -0.04816, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.73201, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver170" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-17.99132, -0.04459, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.3776, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver171" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-15.25817, -0.05362, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.99869, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver172" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-12.57241, -0.04541, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.28284, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver173" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-9.69005, -0.05575, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.39187, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver174" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-6.79101, -0.05729, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.31621, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver175" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-3.96837, -0.0503, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.23908, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver176" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-0.92573, -0.04834, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.75619, 0.1, 1.753)
+mesh = SubResource("G5")
+
+[node name="Paver177" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(2.33137, -0.04583, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.66801, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver178" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(5.76845, -0.05584, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.11615, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver179" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(8.46651, -0.04772, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.18999, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver180" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(10.96794, -0.05057, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.72288, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver181" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(13.48665, -0.05066, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.22454, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver182" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(15.85075, -0.05081, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.41365, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver183" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(18.807, -0.04863, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.40884, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver184" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(22.18421, -0.04536, 10.64)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25558, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver185" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-19.1708, -0.05373, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.3375, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver186" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-16.81295, -0.05101, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.2882, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver187" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-14.23431, -0.05061, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.77909, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver188" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-11.29111, -0.04538, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.0173, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver189" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-7.92123, -0.05767, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.63246, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver190" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-4.23632, -0.04599, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.64735, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver191" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(-0.65259, -0.05926, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.43012, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver192" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(2.18635, -0.05421, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.15777, 0.1, 1.753)
+mesh = SubResource("G15")
+
+[node name="Paver193" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(4.88158, -0.04543, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.14269, 0.1, 1.753)
+mesh = SubResource("G13")
+
+[node name="Paver194" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(7.55505, -0.04564, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.11426, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="Paver195" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(10.38782, -0.04595, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.46129, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver196" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(13.49139, -0.04622, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.65584, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver197" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(16.40252, -0.05231, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.07643, 0.1, 1.753)
+mesh = SubResource("G7")
+
+[node name="Paver198" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(19.06424, -0.05054, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.157, 0.1, 1.753)
+mesh = SubResource("G11")
+
+[node name="Paver199" type="MeshInstance3D" parent="Paving"]
+material_override = SubResource("CutStone")
+position = Vector3(21.94157, -0.05057, 12.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.50766, 0.1, 1.753)
+mesh = SubResource("G3")
+
+[node name="RoadBorder" type="MeshInstance3D" parent="Paving"]
+position = Vector3(-4, 0.014, 3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.22, 0.045, 22)
+mesh = SubResource("G17")
+
+[node name="BrassSeam" type="MeshInstance3D" parent="Paving"]
+position = Vector3(-4, 0.04, 3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.045, 0.015, 22)
+mesh = SubResource("G19")
+
+[node name="RoadBorder2" type="MeshInstance3D" parent="Paving"]
+position = Vector3(4, 0.014, 3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.22, 0.045, 22)
+mesh = SubResource("G17")
+
+[node name="BrassSeam2" type="MeshInstance3D" parent="Paving"]
+position = Vector3(4, 0.04, 3)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.045, 0.015, 22)
+mesh = SubResource("G19")
+
+[node name="Curtain" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-11.9, 2.25, -9)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(15.4, 4.5, 2.1)
+mesh = SubResource("G21")
+material_override = SubResource("Wear0343f50")
+
+[node name="Ashlar" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-18.56, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar2" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-16.36, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar3" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-14.16, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar4" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-11.96, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar5" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-9.76, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar6" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-7.56, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar7" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-5.36, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar8" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-18.23, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar9" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-16.03, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar10" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-13.83, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar11" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-11.63, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar12" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-9.43, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar13" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-7.23, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar14" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-5.03, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar15" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-18.56, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar16" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-16.36, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar17" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-14.16, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar18" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-11.96, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar19" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-9.76, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar20" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-7.56, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar21" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-5.36, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar22" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-18.23, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar23" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-16.03, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar24" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-13.83, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar25" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-11.63, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar26" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-9.43, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar27" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-7.23, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar28" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-5.03, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Parapet" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-11.9, 4.45, -9)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(16, 0.38, 2.65)
+mesh = SubResource("G31")
+material_override = SubResource("Wear0667383")
+
+[node name="Merlon" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-18.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon2" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-16.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon3" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-14.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon4" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-12.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon5" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-10.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon6" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-8.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon7" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-6.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon8" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-4.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="ButtressFoot" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-10.5, 0.34, -7.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.2, 0.66, 1.55)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0627080")
+
+[node name="Buttress" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-10.5, 2.17, -7.74)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 3.4, 1.03)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0566473")
+
+[node name="ButtressCap" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-10.5, 4, -7.8)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.02, 0.32, 1.35)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear076818b")
+
+[node name="ButtressFoot2" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-17.2, 0.34, -7.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.2, 0.66, 1.55)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0627080")
+
+[node name="Buttress2" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-17.2, 2.17, -7.74)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 3.4, 1.03)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0566473")
+
+[node name="ButtressCap2" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(-17.2, 4, -7.8)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.02, 0.32, 1.35)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear076818b")
+
+[node name="Curtain2" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(11.9, 2.25, -9)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(15.4, 4.5, 2.1)
+mesh = SubResource("G21")
+material_override = SubResource("Wear0343f50")
+
+[node name="Ashlar29" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(5.24, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar30" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(7.44, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar31" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(9.64, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar32" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(11.84, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar33" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(14.04, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar34" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(16.24, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar35" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(18.44, 0.48, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar36" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(5.57, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar37" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(7.77, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar38" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(9.97, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar39" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(12.17, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar40" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(14.37, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar41" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(16.57, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar42" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(18.77, 1.42, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar43" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(5.24, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar44" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(7.44, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar45" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(9.64, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar46" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(11.84, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar47" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(14.04, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar48" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(16.24, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar49" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(18.44, 2.36, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar50" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(5.57, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar51" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(7.77, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar52" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(9.97, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Ashlar53" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(12.17, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0526071")
+
+[node name="Ashlar54" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(14.37, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear04b5967")
+
+[node name="Ashlar55" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(16.57, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0536171")
+
+[node name="Ashlar56" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(18.77, 3.3, -7.94)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.14, 0.87, 0.17)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0495869")
+
+[node name="Parapet2" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(11.9, 4.45, -9)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(16, 0.38, 2.65)
+mesh = SubResource("G31")
+material_override = SubResource("Wear0667383")
+
+[node name="Merlon9" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(4.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon10" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(6.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon11" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(8.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon12" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(10.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon13" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(12.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon14" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(14.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon15" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(16.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="Merlon16" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(18.9, 4.98, -8.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.03, 0.96, 1.31)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0586779")
+
+[node name="ButtressFoot3" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(10.5, 0.34, -7.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.2, 0.66, 1.55)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0627080")
+
+[node name="Buttress3" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(10.5, 2.17, -7.74)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 3.4, 1.03)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0566473")
+
+[node name="ButtressCap3" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(10.5, 4, -7.8)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.02, 0.32, 1.35)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear076818b")
+
+[node name="ButtressFoot4" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(17.2, 0.34, -7.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.2, 0.66, 1.55)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0627080")
+
+[node name="Buttress4" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(17.2, 2.17, -7.74)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 3.4, 1.03)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0566473")
+
+[node name="ButtressCap4" type="MeshInstance3D" parent="CurtainWall"]
+position = Vector3(17.2, 4, -7.8)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.02, 0.32, 1.35)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear076818b")
+
+[node name="Grating" type="Node3D" parent="CrownGate"]
+
+[node name="Passage" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(0, 2.4, -9.25)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.25, 5.1, 1)
+mesh = SubResource("G41")
+
+[node name="Portcullis" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(-2.35, 1.62737, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 3.19474, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis2" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(-1.88, 1.94882, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 3.83765, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis3" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(-1.41, 2.13687, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 4.21375, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis4" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(-0.94, 2.25384, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 4.44768, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis5" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(-0.47, 2.31899, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 4.57799, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis6" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(0, 2.34, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 4.62, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis7" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(0.47, 2.31899, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 4.57799, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis8" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(0.94, 2.25384, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 4.44768, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis9" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(1.41, 2.13687, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 4.21375, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis10" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(1.88, 1.94882, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 3.83765, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="Portcullis11" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(2.35, 1.62737, -8.66)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.15, 3.19474, 0.15)
+mesh = SubResource("G43")
+material_override = SubResource("Wear3566068")
+
+[node name="IronBrace" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(0, 1.04, -8.61)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.4, 0.13, 0.15)
+mesh = SubResource("G45")
+material_override = SubResource("Wear3696d6e")
+
+[node name="IronBrace2" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(0, 2.5, -8.61)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.4, 0.13, 0.15)
+mesh = SubResource("G45")
+material_override = SubResource("Wear3696d6e")
+
+[node name="IronBrace3" type="MeshInstance3D" parent="CrownGate/Grating"]
+position = Vector3(0, 3.05, -8.61)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(5.4, 0.13, 0.15)
+mesh = SubResource("G45")
+material_override = SubResource("Wear3696d6e")
+
+[node name="GatePier" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-3, 0.39, -8.55)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.84, 0.75, 1.9)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0a29883")
+
+[node name="GatePier2" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-3, 1.17, -8.55)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.84, 0.75, 1.9)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear091897c")
+
+[node name="GatePier3" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-3, 1.95, -8.55)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.84, 0.75, 1.9)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0a29883")
+
+[node name="GatePier4" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(3, 0.39, -8.55)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.84, 0.75, 1.9)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0a29883")
+
+[node name="GatePier5" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(3, 1.17, -8.55)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.84, 0.75, 1.9)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear091897c")
+
+[node name="GatePier6" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(3, 1.95, -8.55)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.84, 0.75, 1.9)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0a29883")
+
+[node name="ArchStone" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(3, 2.15, -8.53)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0938d82")
+
+[node name="ArchStone2" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(2.89778, 2.92646, -8.53)
+rotation = Vector3(0, 0, 0.2618)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0b3a68a")
+
+[node name="ArchStone3" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(2.59808, 3.65, -8.53)
+rotation = Vector3(0, 0, 0.5236)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0938d82")
+
+[node name="ArchStone4" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(2.12132, 4.27132, -8.53)
+rotation = Vector3(0, 0, 0.7854)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0b3a68a")
+
+[node name="ArchStone5" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(1.5, 4.74808, -8.53)
+rotation = Vector3(0, 0, 1.0472)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0938d82")
+
+[node name="ArchStone6" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(0.77646, 5.04778, -8.53)
+rotation = Vector3(0, 0, 1.309)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0b3a68a")
+
+[node name="ArchStone7" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(0, 5.15, -8.53)
+rotation = Vector3(0, 0, 1.5708)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0938d82")
+
+[node name="ArchStone8" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-0.77646, 5.04778, -8.53)
+rotation = Vector3(0, 0, 1.8326)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0b3a68a")
+
+[node name="ArchStone9" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-1.5, 4.74808, -8.53)
+rotation = Vector3(0, 0, 2.0944)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0938d82")
+
+[node name="ArchStone10" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-2.12132, 4.27132, -8.53)
+rotation = Vector3(0, 0, 2.35619)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0b3a68a")
+
+[node name="ArchStone11" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-2.59808, 3.65, -8.53)
+rotation = Vector3(0, 0, 2.61799)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0938d82")
+
+[node name="ArchStone12" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-2.89778, 2.92646, -8.53)
+rotation = Vector3(0, 0, 2.87979)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0b3a68a")
+
+[node name="ArchStone13" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(-3, 2.15, -8.53)
+rotation = Vector3(0, 0, 3.14159)
+scale = Vector3(0.87, 0.78, 1.97)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0938d82")
+
+[node name="Keystone" type="MeshInstance3D" parent="CrownGate"]
+position = Vector3(0, 5.18, -8.43)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.91, 0.99, 2.08)
+mesh = ExtResource("DressedBlock")
+material_override = SubResource("Wear0c2ad87")
+
+[node name="FlankingTower" type="Node3D" parent="CrownGate"]
+position = Vector3(-4.84, 0, -9.12)
+rotation = Vector3(0, -0.18, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 0.33, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.65, 0.66, 3.65)
+mesh = SubResource("G57")
+material_override = SubResource("Wear0697684")
+
+[node name="Tower" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 2.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.13, 4.35, 3.13)
+mesh = SubResource("G59")
+material_override = SubResource("Wear0586675")
+
+[node name="Band" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 1, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25, 0.21, 3.25)
+mesh = SubResource("G61")
+material_override = SubResource("Wear078818a")
+
+[node name="Band2" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 3.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25, 0.21, 3.25)
+mesh = SubResource("G61")
+material_override = SubResource("Wear078818a")
+
+[node name="Band3" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 4.8, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25, 0.21, 3.25)
+mesh = SubResource("G61")
+material_override = SubResource("Wear078818a")
+
+[node name="Eaves" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 5.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.7, 0.55, 3.7)
+mesh = SubResource("G63")
+material_override = SubResource("Wear034434e")
+
+[node name="Roof" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 6.25, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.95, 1.8, 3.95)
+mesh = SubResource("G65")
+
+[node name="Finial" type="MeshInstance3D" parent="CrownGate/FlankingTower"]
+position = Vector3(0, 7.37, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.65, 0.23)
+mesh = SubResource("G67")
+
+[node name="OathStandard" type="Node3D" parent="CurtainWall"]
+position = Vector3(-12.6, 0, -7.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Pole" type="MeshInstance3D" parent="CurtainWall/OathStandard"]
+position = Vector3(0, 4.23, 0)
+rotation = Vector3(1.5708, 1.5708, 0)
+scale = Vector3(0.134, 2.24, 0.134)
+mesh = SubResource("G69")
+material_override = SubResource("Wear1b29c71")
+
+[node name="Cloth" type="MeshInstance3D" parent="CurtainWall/OathStandard"]
+position = Vector3(0, 2.92, 0.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 2.52, 0.1)
+mesh = SubResource("G71")
+material_override = SubResource("Wear2853e45")
+
+[node name="Swallowtail" type="MeshInstance3D" parent="CurtainWall/OathStandard"]
+position = Vector3(0, 1.56, 0.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.04, 0.72, 0.15)
+mesh = SubResource("G72")
+material_override = SubResource("Wear2853e45")
+
+[node name="CrownPoint" type="MeshInstance3D" parent="CurtainWall/OathStandard"]
+position = Vector3(-0.415, 2.93, 0.16)
+rotation = Vector3(0.32962, -1.5708, 0)
+scale = Vector3(0.088, 0.40162, 0.088)
+mesh = SubResource("G74")
+
+[node name="CrownPoint2" type="MeshInstance3D" parent="CurtainWall/OathStandard"]
+position = Vector3(0, 3.01, 0.16)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.088, 0.54, 0.088)
+mesh = SubResource("G74")
+
+[node name="CrownPoint3" type="MeshInstance3D" parent="CurtainWall/OathStandard"]
+position = Vector3(0.415, 2.93, 0.16)
+rotation = Vector3(0.32962, 1.5708, 0)
+scale = Vector3(0.088, 0.40162, 0.088)
+mesh = SubResource("G74")
+
+[node name="CrownBand" type="MeshInstance3D" parent="CurtainWall/OathStandard"]
+position = Vector3(0, 2.7, 0.17)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.83, 0.099, 0.08)
+mesh = SubResource("G75")
+
+[node name="FlankingTower2" type="Node3D" parent="CrownGate"]
+position = Vector3(4.84, 0, -9.12)
+rotation = Vector3(0, 0.18, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 0.33, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.65, 0.66, 3.65)
+mesh = SubResource("G57")
+material_override = SubResource("Wear0697684")
+
+[node name="Tower" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 2.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.13, 4.35, 3.13)
+mesh = SubResource("G59")
+material_override = SubResource("Wear0586675")
+
+[node name="Band" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 1, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25, 0.21, 3.25)
+mesh = SubResource("G61")
+material_override = SubResource("Wear078818a")
+
+[node name="Band2" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 3.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25, 0.21, 3.25)
+mesh = SubResource("G61")
+material_override = SubResource("Wear078818a")
+
+[node name="Band3" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 4.8, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.25, 0.21, 3.25)
+mesh = SubResource("G61")
+material_override = SubResource("Wear078818a")
+
+[node name="Eaves" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 5.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.7, 0.55, 3.7)
+mesh = SubResource("G63")
+material_override = SubResource("Wear034434e")
+
+[node name="Roof" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 6.25, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.95, 1.8, 3.95)
+mesh = SubResource("G65")
+
+[node name="Finial" type="MeshInstance3D" parent="CrownGate/FlankingTower2"]
+position = Vector3(0, 7.37, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.23, 0.65, 0.23)
+mesh = SubResource("G67")
+
+[node name="OathStandard2" type="Node3D" parent="CurtainWall"]
+position = Vector3(12.6, 0, -7.69)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Pole" type="MeshInstance3D" parent="CurtainWall/OathStandard2"]
+position = Vector3(0, 4.23, 0)
+rotation = Vector3(1.5708, 1.5708, 0)
+scale = Vector3(0.134, 2.24, 0.134)
+mesh = SubResource("G69")
+material_override = SubResource("Wear1b29c71")
+
+[node name="Cloth" type="MeshInstance3D" parent="CurtainWall/OathStandard2"]
+position = Vector3(0, 2.92, 0.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.75, 2.52, 0.1)
+mesh = SubResource("G71")
+material_override = SubResource("Wear2853e45")
+
+[node name="Swallowtail" type="MeshInstance3D" parent="CurtainWall/OathStandard2"]
+position = Vector3(0, 1.56, 0.08)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.04, 0.72, 0.15)
+mesh = SubResource("G72")
+material_override = SubResource("Wear2853e45")
+
+[node name="CrownPoint" type="MeshInstance3D" parent="CurtainWall/OathStandard2"]
+position = Vector3(-0.415, 2.93, 0.16)
+rotation = Vector3(0.32962, -1.5708, 0)
+scale = Vector3(0.088, 0.40162, 0.088)
+mesh = SubResource("G74")
+
+[node name="CrownPoint2" type="MeshInstance3D" parent="CurtainWall/OathStandard2"]
+position = Vector3(0, 3.01, 0.16)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.088, 0.54, 0.088)
+mesh = SubResource("G74")
+
+[node name="CrownPoint3" type="MeshInstance3D" parent="CurtainWall/OathStandard2"]
+position = Vector3(0.415, 2.93, 0.16)
+rotation = Vector3(0.32962, 1.5708, 0)
+scale = Vector3(0.088, 0.40162, 0.088)
+mesh = SubResource("G74")
+
+[node name="CrownBand" type="MeshInstance3D" parent="CurtainWall/OathStandard2"]
+position = Vector3(0, 2.7, 0.17)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.83, 0.099, 0.08)
+mesh = SubResource("G75")
+
+[node name="CrownInlay" type="Node3D" parent="Paving"]
+position = Vector3(0, 0.036, 2.8)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="InlaidSeal" type="MeshInstance3D" parent="Paving/CrownInlay"]
+cast_shadow = 0
+mesh = SubResource("SealPlate")
+
+[node name="Beacon" type="Node3D" parent="YardDetails"]
+position = Vector3(-7.35, 0, -7.17)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+script = ExtResource("TorchMotion")
+
+[node name="LivingFlame" type="MeshInstance3D" parent="YardDetails/Beacon"]
+position = Vector3(0, 2.89, 0)
+cast_shadow = 0
+mesh = SubResource("LivingFire")
+
+[node name="Foot" type="MeshInstance3D" parent="YardDetails/Beacon"]
+position = Vector3(0, 0.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.12, 0.34, 1.12)
+mesh = SubResource("G81")
+
+[node name="Shaft" type="MeshInstance3D" parent="YardDetails/Beacon"]
+position = Vector3(0, 0.89, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.46, 1.23, 0.46)
+mesh = SubResource("G83")
+material_override = SubResource("Wear05b5a55")
+
+[node name="CopperBowl" type="MeshInstance3D" parent="YardDetails/Beacon"]
+position = Vector3(0, 1.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.08, 0.43, 1.08)
+mesh = SubResource("G85")
+material_override = SubResource("Wear3a2784f")
+
+[node name="Firelight" type="OmniLight3D" parent="YardDetails/Beacon"]
+position = Vector3(0, 2.52, 0.44)
+light_color = Color(1, 0.51, 0.19, 1)
+light_energy = 2.55
+omni_range = 6.5
+
+[node name="Beacon2" type="Node3D" parent="YardDetails"]
+position = Vector3(7.35, 0, -7.17)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+script = ExtResource("TorchMotion")
+
+[node name="LivingFlame" type="MeshInstance3D" parent="YardDetails/Beacon2"]
+position = Vector3(0, 2.89, 0)
+cast_shadow = 0
+mesh = SubResource("LivingFire")
+
+[node name="Foot" type="MeshInstance3D" parent="YardDetails/Beacon2"]
+position = Vector3(0, 0.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.12, 0.34, 1.12)
+mesh = SubResource("G81")
+
+[node name="Shaft" type="MeshInstance3D" parent="YardDetails/Beacon2"]
+position = Vector3(0, 0.89, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.46, 1.23, 0.46)
+mesh = SubResource("G83")
+material_override = SubResource("Wear05b5a55")
+
+[node name="CopperBowl" type="MeshInstance3D" parent="YardDetails/Beacon2"]
+position = Vector3(0, 1.61, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.08, 0.43, 1.08)
+mesh = SubResource("G85")
+material_override = SubResource("Wear3a2784f")
+
+[node name="Firelight" type="OmniLight3D" parent="YardDetails/Beacon2"]
+position = Vector3(0, 2.52, 0.44)
+light_color = Color(1, 0.51, 0.19, 1)
+light_energy = 2.55
+omni_range = 6.5
+
+[node name="Cask" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-18.8, 0.63, -7.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 1.23, 0.95)
+mesh = SubResource("G91")
+material_override = SubResource("Wear1796448")
+
+[node name="CaskHoop" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-18.8, 0.25, -7.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="CaskHoop2" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-18.8, 0.94, -7.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="Cask2" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-19.1, 0.63, -6.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 1.23, 0.95)
+mesh = SubResource("G91")
+material_override = SubResource("Wear1796448")
+
+[node name="CaskHoop3" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-19.1, 0.25, -6.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="CaskHoop4" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-19.1, 0.94, -6.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="Cask3" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-18.8, 0.63, -6.07)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 1.23, 0.95)
+mesh = SubResource("G91")
+material_override = SubResource("Wear1796448")
+
+[node name="CaskHoop5" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-18.8, 0.25, -6.07)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="CaskHoop6" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-18.8, 0.94, -6.07)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="Cask4" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(18.8, 0.63, -7.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 1.23, 0.95)
+mesh = SubResource("G91")
+material_override = SubResource("Wear1796448")
+
+[node name="CaskHoop7" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(18.8, 0.25, -7.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="CaskHoop8" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(18.8, 0.94, -7.05)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="Cask5" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(19.1, 0.63, -6.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 1.23, 0.95)
+mesh = SubResource("G91")
+material_override = SubResource("Wear1796448")
+
+[node name="CaskHoop9" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(19.1, 0.25, -6.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="CaskHoop10" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(19.1, 0.94, -6.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="Cask6" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(18.8, 0.63, -6.07)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 1.23, 0.95)
+mesh = SubResource("G91")
+material_override = SubResource("Wear1796448")
+
+[node name="CaskHoop11" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(18.8, 0.25, -6.07)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="CaskHoop12" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(18.8, 0.94, -6.07)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.105, 0.95)
+mesh = SubResource("G93")
+material_override = SubResource("Wear3454a4e")
+
+[node name="CurbStone" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(16.05666, 0.05, 13.2506)
+rotation = Vector3(0, 0.05247, 0)
+scale = Vector3(0.84665, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone2" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(4.89136, 0.05, 13.23931)
+rotation = Vector3(0, 0.06679, 0)
+scale = Vector3(0.89812, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone3" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(17.01337, 0.05, 13.05439)
+rotation = Vector3(0, 0.07728, 0)
+scale = Vector3(1.0817, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone4" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(9.81116, 0.05, 13.53017)
+rotation = Vector3(0, 0.05696, 0)
+scale = Vector3(1.09212, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone5" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-12.4743, 0.05, 13.11118)
+rotation = Vector3(0, 0.00928, 0)
+scale = Vector3(1.66228, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone6" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(5.19559, 0.05, 13.25914)
+rotation = Vector3(0, 0.08065, 0)
+scale = Vector3(1.29645, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone7" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(1.49096, 0.05, 13.43518)
+rotation = Vector3(0, 0.00372, 0)
+scale = Vector3(1.0084, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone8" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(4.90477, 0.05, 13.37993)
+rotation = Vector3(0, 0.02148, 0)
+scale = Vector3(1.51747, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone9" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(13.27021, 0.05, 13.27671)
+rotation = Vector3(0, 0.06495, 0)
+scale = Vector3(1.60583, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone10" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-3.92687, 0.05, 13.59545)
+rotation = Vector3(0, 0.00949, 0)
+scale = Vector3(1.58996, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone11" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-15.47192, 0.05, 13.32736)
+rotation = Vector3(0, 0.07751, 0)
+scale = Vector3(1.10956, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="CurbStone12" type="MeshInstance3D" parent="YardDetails"]
+position = Vector3(-4.11326, 0.05, 13.28333)
+rotation = Vector3(0, 0.0276, 0)
+scale = Vector3(1.68691, 0.2, 0.45)
+mesh = SubResource("G95")
+material_override = SubResource("Wear0727d81")
+
+[node name="RoofAndLoops" parent="CrownGate/FlankingTower" instance=ExtResource("TowerTrim")]
+
+[node name="RoofAndLoops" parent="CrownGate/FlankingTower2" instance=ExtResource("TowerTrim")]

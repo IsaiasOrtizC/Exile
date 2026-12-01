@@ -1,0 +1,1187 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M4146470"]
+albedo_color = Color(0.05286, 0.06125, 0.06301, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G1"]
+size = Vector3(1, 1, 1)
+material = SubResource("M4146470")
+
+[sub_resource type="StandardMaterial3D" id="M7481840"]
+albedo_color = Color(0.17465, 0.21953, 0.23074, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G3"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7481840")
+
+[sub_resource type="StandardMaterial3D" id="M5267730"]
+albedo_color = Color(0.08438, 0.13563, 0.17144, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G5"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5267730")
+
+[sub_resource type="StandardMaterial3D" id="M7180830"]
+albedo_color = Color(0.16513, 0.21586, 0.22697, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G7"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7180830")
+
+[sub_resource type="StandardMaterial3D" id="M8589890"]
+albedo_color = Color(0.23455, 0.25016, 0.25016, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G9"]
+size = Vector3(1, 1, 1)
+material = SubResource("M8589890")
+
+[sub_resource type="StandardMaterial3D" id="M3b4d550"]
+albedo_color = Color(0.04374, 0.07421, 0.09084, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G11"]
+size = Vector3(1, 1, 1)
+material = SubResource("M3b4d550")
+
+[sub_resource type="StandardMaterial3D" id="M8f91880"]
+albedo_color = Color(0.27468, 0.28315, 0.2462, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G13"]
+size = Vector3(1, 1, 1)
+material = SubResource("M8f91880")
+
+[sub_resource type="StandardMaterial3D" id="M777e7b0"]
+albedo_color = Color(0.18447, 0.20864, 0.19807, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G15"]
+size = Vector3(1, 1, 1)
+material = SubResource("M777e7b0")
+
+[sub_resource type="StandardMaterial3D" id="M707e840"]
+albedo_color = Color(0.16203, 0.20864, 0.23074, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G17"]
+size = Vector3(1, 1, 1)
+material = SubResource("M707e840")
+
+[sub_resource type="StandardMaterial3D" id="M798a8d0"]
+albedo_color = Color(0.1912, 0.25415, 0.26636, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G19"]
+radial_segments = 12
+rings = 0
+height = 1.0
+top_radius = 0.44
+bottom_radius = 0.5
+material = SubResource("M798a8d0")
+
+[sub_resource type="StandardMaterial3D" id="M8c98980"]
+albedo_color = Color(0.26225, 0.31399, 0.31399, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G21"]
+radial_segments = 12
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.43
+material = SubResource("M8c98980")
+
+[sub_resource type="StandardMaterial3D" id="M536c790"]
+albedo_color = Color(0.0865, 0.14996, 0.1912, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G23"]
+radial_segments = 12
+rings = 0
+height = 1.0
+top_radius = 0.008
+bottom_radius = 0.5
+material = SubResource("M536c790")
+
+[node name="UpperWard" type="Node3D"]
+
+
+[node name="Hillside" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="HillsideStone" type="MeshInstance3D" parent="Hillside"]
+position = Vector3(0, -1.16, -25)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(118, 1.2, 105)
+mesh = SubResource("G1")
+
+[node name="Townhouse" type="Node3D" parent="Hillside"]
+position = Vector3(-22.55, 0, -19.35611)
+rotation = Vector3(0, -0.07803, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(0, 2.775, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 5.55, 4.1)
+mesh = SubResource("G3")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(0, 6.36, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(0, 6.36, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(1.8, 7.4, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(1.8, 8.35, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(-2.15, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(-2.15, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(0, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(0, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(2.15, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse"]
+position = Vector3(2.15, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse2" type="Node3D" parent="Hillside"]
+position = Vector3(-14.5, 0, -21.18723)
+rotation = Vector3(0, 0.06528, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(0, 3.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 6.3, 4.1)
+mesh = SubResource("G15")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(0, 7.11, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(0, 7.11, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(1.8, 8.15, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(1.8, 9.1, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(-2.15, 5.05, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(-2.15, 4.46, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(0, 5.05, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(0, 4.46, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(2.15, 5.05, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse2"]
+position = Vector3(2.15, 4.46, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse3" type="Node3D" parent="Hillside"]
+position = Vector3(-6.45, 0, -19.09184)
+rotation = Vector3(0, 0.11507, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(0, 2.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 4.8, 4.1)
+mesh = SubResource("G17")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(0, 5.61, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(0, 5.61, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(1.8, 6.65, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(1.8, 7.6, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(-2.15, 3.55, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(-2.15, 2.96, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(0, 3.55, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(0, 2.96, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(2.15, 3.55, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse3"]
+position = Vector3(2.15, 2.96, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse4" type="Node3D" parent="Hillside"]
+position = Vector3(1.6, 0, -20)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(0, 2.775, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 5.55, 4.1)
+mesh = SubResource("G3")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(0, 6.36, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(0, 6.36, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(1.8, 7.4, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(1.8, 8.35, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(-2.15, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(-2.15, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(0, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(0, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(2.15, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse4"]
+position = Vector3(2.15, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse5" type="Node3D" parent="Hillside"]
+position = Vector3(9.65, 0, -20.90816)
+rotation = Vector3(0, -0.11507, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(0, 3.15, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 6.3, 4.1)
+mesh = SubResource("G15")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(0, 7.11, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(0, 7.11, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(1.8, 8.15, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(1.8, 9.1, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(-2.15, 5.05, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(-2.15, 4.46, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(0, 5.05, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(0, 4.46, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(2.15, 5.05, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse5"]
+position = Vector3(2.15, 4.46, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse6" type="Node3D" parent="Hillside"]
+position = Vector3(17.7, 0, -18.81277)
+rotation = Vector3(0, -0.06528, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(0, 2.4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 4.8, 4.1)
+mesh = SubResource("G17")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(0, 5.61, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(0, 5.61, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(1.8, 6.65, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(1.8, 7.6, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(-2.15, 3.55, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(-2.15, 2.96, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(0, 3.55, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(0, 2.96, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(2.15, 3.55, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse6"]
+position = Vector3(2.15, 2.96, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse7" type="Node3D" parent="Hillside"]
+position = Vector3(25.75, 0, -20.64389)
+rotation = Vector3(0, 0.07803, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(0, 2.775, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 5.55, 4.1)
+mesh = SubResource("G3")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(0, 6.36, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(0, 6.36, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(1.8, 7.4, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(1.8, 8.35, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(-2.15, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(-2.15, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(0, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(0, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(2.15, 4.3, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse7"]
+position = Vector3(2.15, 3.71, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse8" type="Node3D" parent="Hillside"]
+position = Vector3(-27.05, 0, -28.35611)
+rotation = Vector3(0, -0.07803, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(0, 4.375, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 8.75, 4.1)
+mesh = SubResource("G3")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(0, 9.56, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(0, 9.56, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(1.8, 10.6, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(1.8, 11.55, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(-2.15, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(-2.15, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(0, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(0, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(2.15, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse8"]
+position = Vector3(2.15, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse9" type="Node3D" parent="Hillside"]
+position = Vector3(-19, 0, -30.18723)
+rotation = Vector3(0, 0.06528, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(0, 4.75, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 9.5, 4.1)
+mesh = SubResource("G15")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(0, 10.31, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(0, 10.31, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(1.8, 11.35, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(1.8, 12.3, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(-2.15, 8.25, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(-2.15, 7.66, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(0, 8.25, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(0, 7.66, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(2.15, 8.25, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse9"]
+position = Vector3(2.15, 7.66, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse10" type="Node3D" parent="Hillside"]
+position = Vector3(-10.95, 0, -28.09184)
+rotation = Vector3(0, 0.11507, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(0, 4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 8, 4.1)
+mesh = SubResource("G17")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(0, 8.81, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(0, 8.81, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(1.8, 9.85, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(1.8, 10.8, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(-2.15, 6.75, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(-2.15, 6.16, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(0, 6.75, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(0, 6.16, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(2.15, 6.75, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse10"]
+position = Vector3(2.15, 6.16, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse11" type="Node3D" parent="Hillside"]
+position = Vector3(-2.9, 0, -29)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(0, 4.375, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 8.75, 4.1)
+mesh = SubResource("G3")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(0, 9.56, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(0, 9.56, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(1.8, 10.6, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(1.8, 11.55, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(-2.15, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(-2.15, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(0, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(0, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(2.15, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse11"]
+position = Vector3(2.15, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse12" type="Node3D" parent="Hillside"]
+position = Vector3(5.15, 0, -29.90816)
+rotation = Vector3(0, -0.11507, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(0, 4.75, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 9.5, 4.1)
+mesh = SubResource("G15")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(0, 10.31, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(0, 10.31, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(1.8, 11.35, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(1.8, 12.3, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(-2.15, 8.25, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(-2.15, 7.66, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(0, 8.25, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(0, 7.66, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(2.15, 8.25, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse12"]
+position = Vector3(2.15, 7.66, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse13" type="Node3D" parent="Hillside"]
+position = Vector3(13.2, 0, -27.81277)
+rotation = Vector3(0, -0.06528, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(0, 4, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 8, 4.1)
+mesh = SubResource("G17")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(0, 8.81, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(0, 8.81, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(1.8, 9.85, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(1.8, 10.8, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(-2.15, 6.75, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(-2.15, 6.16, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(0, 6.75, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(0, 6.16, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(2.15, 6.75, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse13"]
+position = Vector3(2.15, 6.16, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Townhouse14" type="Node3D" parent="Hillside"]
+position = Vector3(21.25, 0, -29.64389)
+rotation = Vector3(0, 0.07803, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plaster" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(0, 4.375, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(7.4, 8.75, 4.1)
+mesh = SubResource("G3")
+
+[node name="SlateRoof" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(0, 9.56, -1.22)
+rotation = Vector3(-0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="SlateRoof2" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(0, 9.56, 1.22)
+rotation = Vector3(0.54, 0, 0)
+scale = Vector3(7.85, 0.22, 2.96)
+mesh = SubResource("G5")
+
+[node name="Stack" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(1.8, 10.6, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.65, 1.92, 0.85)
+mesh = SubResource("G7")
+
+[node name="Cap" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(1.8, 11.55, 0.27)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.82, 0.18, 0.99)
+mesh = SubResource("G9")
+
+[node name="Recess" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(-2.15, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(-2.15, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess2" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(0, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill2" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(0, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Recess3" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(2.15, 7.5, 2.06)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.67, 1.15, 0.085)
+mesh = SubResource("G11")
+
+[node name="Sill3" type="MeshInstance3D" parent="Hillside/Townhouse14"]
+position = Vector3(2.15, 6.91, 2.11)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.89, 0.12, 0.24)
+mesh = SubResource("G13")
+
+[node name="Watchtower" type="Node3D" parent="Hillside"]
+position = Vector3(-14, 0, -38)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Tower" type="MeshInstance3D" parent="Hillside/Watchtower"]
+position = Vector3(0, 8, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.9, 16, 3.9)
+mesh = SubResource("G19")
+
+[node name="Cornice" type="MeshInstance3D" parent="Hillside/Watchtower"]
+position = Vector3(0, 15.8, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(4.28, 0.5, 4.28)
+mesh = SubResource("G21")
+
+[node name="Spire" type="MeshInstance3D" parent="Hillside/Watchtower"]
+position = Vector3(0, 18, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(4.35, 4.2, 4.35)
+mesh = SubResource("G23")
+
+[node name="Watchtower2" type="Node3D" parent="Hillside"]
+position = Vector3(-7.3, 0, -39.2)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Tower" type="MeshInstance3D" parent="Hillside/Watchtower2"]
+position = Vector3(0, 9.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.9, 19, 3.9)
+mesh = SubResource("G19")
+
+[node name="Cornice" type="MeshInstance3D" parent="Hillside/Watchtower2"]
+position = Vector3(0, 18.8, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(4.28, 0.5, 4.28)
+mesh = SubResource("G21")
+
+[node name="Spire" type="MeshInstance3D" parent="Hillside/Watchtower2"]
+position = Vector3(0, 21, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(4.35, 4.2, 4.35)
+mesh = SubResource("G23")
+
+[node name="Watchtower3" type="Node3D" parent="Hillside"]
+position = Vector3(11, 0, -38)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Tower" type="MeshInstance3D" parent="Hillside/Watchtower3"]
+position = Vector3(0, 7.5, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.9, 15, 3.9)
+mesh = SubResource("G19")
+
+[node name="Cornice" type="MeshInstance3D" parent="Hillside/Watchtower3"]
+position = Vector3(0, 14.8, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(4.28, 0.5, 4.28)
+mesh = SubResource("G21")
+
+[node name="Spire" type="MeshInstance3D" parent="Hillside/Watchtower3"]
+position = Vector3(0, 17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(4.35, 4.2, 4.35)
+mesh = SubResource("G23")
+

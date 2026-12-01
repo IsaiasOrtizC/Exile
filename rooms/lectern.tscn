@@ -1,0 +1,93 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M6862690"]
+albedo_color = Color(0.13843, 0.12214, 0.14126, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G1"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.5
+material = SubResource("M6862690")
+
+[sub_resource type="StandardMaterial3D" id="M7c66520"]
+albedo_color = Color(0.20156, 0.13287, 0.08438, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G3"]
+radial_segments = 8
+rings = 0
+height = 1.0
+top_radius = 0.36
+bottom_radius = 0.5
+material = SubResource("M7c66520")
+
+[sub_resource type="StandardMaterial3D" id="M7b58450"]
+albedo_color = Color(0.19807, 0.09759, 0.05951, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G5"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7b58450")
+
+[sub_resource type="StandardMaterial3D" id="Mdbceaa0"]
+albedo_color = Color(0.70838, 0.61721, 0.40198, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G7"]
+size = Vector3(1, 1, 1)
+material = SubResource("Mdbceaa0")
+
+[sub_resource type="StandardMaterial3D" id="Mac514d0"]
+albedo_color = Color(0.41254, 0.08228, 0.07421, 1)
+roughness = 0.83
+
+[sub_resource type="SphereMesh" id="G9"]
+radius = 0.5
+height = 1.0
+radial_segments = 8
+rings = 3
+radial_segment_offset = 0
+material = SubResource("Mac514d0")
+
+[node name="Lectern" type="Node3D"]
+
+
+[node name="Foot" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.13, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.1, 0.26, 1)
+mesh = SubResource("G1")
+
+[node name="Stand" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.69, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.42, 1.05, 0.42)
+mesh = SubResource("G3")
+
+[node name="ReadingBoard" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.27, 0.02)
+rotation = Vector3(0.24, 0, 0)
+scale = Vector3(1.38, 0.15, 1.03)
+mesh = SubResource("G5")
+
+[node name="OpenPage" type="MeshInstance3D" parent="."]
+position = Vector3(-0.28, 1.4, 0.03)
+rotation = Vector3(0.24, 0, -0.09)
+scale = Vector3(0.56, 0.075, 0.76)
+mesh = SubResource("G7")
+
+[node name="OpenPage2" type="MeshInstance3D" parent="."]
+position = Vector3(0.28, 1.4, 0.03)
+rotation = Vector3(0.24, 0, 0.09)
+scale = Vector3(0.56, 0.075, 0.76)
+mesh = SubResource("G7")
+
+[node name="Seal" type="MeshInstance3D" parent="."]
+position = Vector3(0.43, 1.4, 0.25)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.16, 0.08, 0.16)
+mesh = SubResource("G9")
+

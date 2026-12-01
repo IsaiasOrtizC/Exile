@@ -1,0 +1,774 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M77757b0"]
+albedo_color = Color(0.18447, 0.17789, 0.19807, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G1"]
+size = Vector3(1, 1, 1)
+material = SubResource("M77757b0")
+
+[sub_resource type="StandardMaterial3D" id="M32313a0"]
+albedo_color = Color(0.0319, 0.03071, 0.04231, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G3"]
+size = Vector3(1, 1, 1)
+material = SubResource("M32313a0")
+
+[sub_resource type="StandardMaterial3D" id="M74313e0"]
+albedo_color = Color(0.17465, 0.03071, 0.04817, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G5"]
+size = Vector3(1, 1, 1)
+material = SubResource("M74313e0")
+
+[sub_resource type="StandardMaterial3D" id="M5440470"]
+albedo_color = Color(0.08866, 0.05127, 0.06301, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G7"]
+size = Vector3(1, 1, 1)
+material = SubResource("M5440470")
+
+[sub_resource type="StandardMaterial3D" id="Ma588560"]
+albedo_color = Color(0.37626, 0.2462, 0.09306, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G9"]
+size = Vector3(1, 1, 1)
+material = SubResource("Ma588560")
+
+[sub_resource type="StandardMaterial3D" id="M736e710"]
+albedo_color = Color(0.17144, 0.15593, 0.16513, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G11"]
+size = Vector3(1, 1, 1)
+material = SubResource("M736e710")
+
+[sub_resource type="StandardMaterial3D" id="M73727c0"]
+albedo_color = Color(0.17144, 0.16827, 0.20156, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G13"]
+radial_segments = 12
+rings = 0
+height = 1.0
+top_radius = 0.43
+bottom_radius = 0.5
+material = SubResource("M73727c0")
+
+[sub_resource type="StandardMaterial3D" id="Mac946d0"]
+albedo_color = Color(0.41254, 0.29614, 0.15293, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G15"]
+radial_segments = 12
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.46
+material = SubResource("Mac946d0")
+
+[sub_resource type="StandardMaterial3D" id="M80313e0"]
+albedo_color = Color(0.21586, 0.03071, 0.04817, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G17"]
+size = Vector3(1, 1, 1)
+material = SubResource("M80313e0")
+
+[sub_resource type="StandardMaterial3D" id="Mc4a2710"]
+albedo_color = Color(0.55201, 0.36131, 0.16513, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G19"]
+size = Vector3(1, 1, 1)
+material = SubResource("Mc4a2710")
+
+[sub_resource type="StandardMaterial3D" id="M6959440"]
+albedo_color = Color(0.14126, 0.0999, 0.05781, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G21"]
+radial_segments = 10
+rings = 0
+height = 1.0
+top_radius = 0.36
+bottom_radius = 0.5
+material = SubResource("M6959440")
+
+[sub_resource type="StandardMaterial3D" id="M9e815a0"]
+albedo_color = Color(0.34191, 0.21953, 0.10224, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G23"]
+radial_segments = 12
+rings = 0
+height = 1.0
+top_radius = 0.5
+bottom_radius = 0.22
+material = SubResource("M9e815a0")
+
+[sub_resource type="StandardMaterial3D" id="Mffa85b1_7"]
+albedo_color = Color(1, 0.39157, 0.10462, 1)
+roughness = 0.83
+emission_enabled = true
+emission = Color(1, 0.39157, 0.10462, 1)
+emission_energy_multiplier = 1.7
+
+[sub_resource type="SphereMesh" id="G25"]
+radius = 0.5
+height = 1.0
+radial_segments = 8
+rings = 3
+radial_segment_offset = 0
+material = SubResource("Mffa85b1_7")
+
+[sub_resource type="StandardMaterial3D" id="Mb9a0710"]
+albedo_color = Color(0.48515, 0.35153, 0.16513, 1)
+roughness = 0.83
+
+[sub_resource type="CylinderMesh" id="G27"]
+radial_segments = 5
+rings = 0
+height = 1.0
+top_radius = 0
+bottom_radius = 0.5
+material = SubResource("Mb9a0710")
+
+[sub_resource type="StandardMaterial3D" id="M7035430"]
+albedo_color = Color(0.16203, 0.0356, 0.05613, 1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="G29"]
+size = Vector3(1, 1, 1)
+material = SubResource("M7035430")
+
+[node name="Tribunal" type="Node3D"]
+
+
+[node name="Dais" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.13, -8)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(11, 0.26, 4.1)
+mesh = SubResource("G1")
+
+[node name="Dais2" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.36, -8.39)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(10.54, 0.26, 3.7)
+mesh = SubResource("G1")
+
+[node name="Dais3" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.59, -8.78)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(10.08, 0.26, 3.3)
+mesh = SubResource("G1")
+
+[node name="Dais4" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.82, -9.17)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(9.62, 0.26, 2.9)
+mesh = SubResource("G1")
+
+[node name="Dais5" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.05, -9.56)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(9.16, 0.26, 2.5)
+mesh = SubResource("G1")
+
+[node name="ThroneBack" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3, -9.18)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.6, 4, 0.5)
+mesh = SubResource("G3")
+
+[node name="Velvet" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3, -8.86)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.94, 3.25, 0.2)
+mesh = SubResource("G5")
+
+[node name="Seat" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.75, -8.45)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(2.35, 0.45, 1.45)
+mesh = SubResource("G7")
+
+[node name="Arm" type="MeshInstance3D" parent="."]
+position = Vector3(-1.1, 2.11, -8.32)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.72, 1.4)
+mesh = SubResource("G9")
+
+[node name="Pillar" type="Node3D" parent="."]
+position = Vector3(-4.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Pillar2" type="Node3D" parent="."]
+position = Vector3(-8.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar2"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar2"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar2"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar2"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar2"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar2"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar2"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Pillar3" type="Node3D" parent="."]
+position = Vector3(-12.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar3"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar3"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar3"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar3"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar3"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar3"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar3"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Pillar4" type="Node3D" parent="."]
+position = Vector3(-16.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar4"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar4"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar4"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar4"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar4"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar4"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar4"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Brazier" type="Node3D" parent="."]
+position = Vector3(-6.5, 0, -6.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Base" type="MeshInstance3D" parent="Brazier"]
+position = Vector3(0, 0.67, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.56, 1.32, 0.56)
+mesh = SubResource("G21")
+
+[node name="Bowl" type="MeshInstance3D" parent="Brazier"]
+position = Vector3(0, 1.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.48, 1)
+mesh = SubResource("G23")
+
+[node name="Ember" type="MeshInstance3D" parent="Brazier"]
+position = Vector3(0, 1.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.7, 0.34, 0.7)
+mesh = SubResource("G25")
+
+[node name="Brazier2" type="Node3D" parent="."]
+position = Vector3(-10.8, 0, -6.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Base" type="MeshInstance3D" parent="Brazier2"]
+position = Vector3(0, 0.67, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.56, 1.32, 0.56)
+mesh = SubResource("G21")
+
+[node name="Bowl" type="MeshInstance3D" parent="Brazier2"]
+position = Vector3(0, 1.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.48, 1)
+mesh = SubResource("G23")
+
+[node name="Ember" type="MeshInstance3D" parent="Brazier2"]
+position = Vector3(0, 1.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.7, 0.34, 0.7)
+mesh = SubResource("G25")
+
+[node name="Brazier3" type="Node3D" parent="."]
+position = Vector3(-15.1, 0, -6.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Base" type="MeshInstance3D" parent="Brazier3"]
+position = Vector3(0, 0.67, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.56, 1.32, 0.56)
+mesh = SubResource("G21")
+
+[node name="Bowl" type="MeshInstance3D" parent="Brazier3"]
+position = Vector3(0, 1.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.48, 1)
+mesh = SubResource("G23")
+
+[node name="Ember" type="MeshInstance3D" parent="Brazier3"]
+position = Vector3(0, 1.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.7, 0.34, 0.7)
+mesh = SubResource("G25")
+
+[node name="Arm2" type="MeshInstance3D" parent="."]
+position = Vector3(1.1, 2.11, -8.32)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.31, 0.72, 1.4)
+mesh = SubResource("G9")
+
+[node name="Pillar5" type="Node3D" parent="."]
+position = Vector3(4.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar5"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar5"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar5"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar5"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar5"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar5"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar5"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Pillar6" type="Node3D" parent="."]
+position = Vector3(8.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar6"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar6"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar6"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar6"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar6"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar6"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar6"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Pillar7" type="Node3D" parent="."]
+position = Vector3(12.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar7"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar7"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar7"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar7"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar7"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar7"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar7"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Pillar8" type="Node3D" parent="."]
+position = Vector3(16.7, 0, -9.4)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Plinth" type="MeshInstance3D" parent="Pillar8"]
+position = Vector3(0, 0.3, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.45, 0.6, 1.45)
+mesh = SubResource("G11")
+
+[node name="Column" type="MeshInstance3D" parent="Pillar8"]
+position = Vector3(0, 3.17, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.04, 5.25, 1.04)
+mesh = SubResource("G13")
+
+[node name="Capital" type="MeshInstance3D" parent="Pillar8"]
+position = Vector3(0, 0.76, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital2" type="MeshInstance3D" parent="Pillar8"]
+position = Vector3(0, 5.58, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Capital3" type="MeshInstance3D" parent="Pillar8"]
+position = Vector3(0, 5.84, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1.4, 0.23, 1.4)
+mesh = SubResource("G15")
+
+[node name="Banner" type="MeshInstance3D" parent="Pillar8"]
+position = Vector3(0, 3.56, 0.67)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.76, 3.18, 0.07)
+mesh = SubResource("G17")
+
+[node name="Gold" type="MeshInstance3D" parent="Pillar8"]
+position = Vector3(0, 3.65, 0.72)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.085, 2.42, 0.04)
+mesh = SubResource("G19")
+
+[node name="Brazier4" type="Node3D" parent="."]
+position = Vector3(6.5, 0, -6.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Base" type="MeshInstance3D" parent="Brazier4"]
+position = Vector3(0, 0.67, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.56, 1.32, 0.56)
+mesh = SubResource("G21")
+
+[node name="Bowl" type="MeshInstance3D" parent="Brazier4"]
+position = Vector3(0, 1.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.48, 1)
+mesh = SubResource("G23")
+
+[node name="Ember" type="MeshInstance3D" parent="Brazier4"]
+position = Vector3(0, 1.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.7, 0.34, 0.7)
+mesh = SubResource("G25")
+
+[node name="Brazier5" type="Node3D" parent="."]
+position = Vector3(10.8, 0, -6.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Base" type="MeshInstance3D" parent="Brazier5"]
+position = Vector3(0, 0.67, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.56, 1.32, 0.56)
+mesh = SubResource("G21")
+
+[node name="Bowl" type="MeshInstance3D" parent="Brazier5"]
+position = Vector3(0, 1.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.48, 1)
+mesh = SubResource("G23")
+
+[node name="Ember" type="MeshInstance3D" parent="Brazier5"]
+position = Vector3(0, 1.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.7, 0.34, 0.7)
+mesh = SubResource("G25")
+
+[node name="Brazier6" type="Node3D" parent="."]
+position = Vector3(15.1, 0, -6.5)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Base" type="MeshInstance3D" parent="Brazier6"]
+position = Vector3(0, 0.67, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.56, 1.32, 0.56)
+mesh = SubResource("G21")
+
+[node name="Bowl" type="MeshInstance3D" parent="Brazier6"]
+position = Vector3(0, 1.48, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(1, 0.48, 1)
+mesh = SubResource("G23")
+
+[node name="Ember" type="MeshInstance3D" parent="Brazier6"]
+position = Vector3(0, 1.68, 0)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.7, 0.34, 0.7)
+mesh = SubResource("G25")
+
+[node name="Crown" type="MeshInstance3D" parent="."]
+position = Vector3(-1.05, 5.1, -9.15)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.4, 1.28, 0.38)
+mesh = SubResource("G27")
+
+[node name="Crown2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.7, 5.28, -9.15)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.4, 1.28, 0.38)
+mesh = SubResource("G27")
+
+[node name="Crown3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.35, 5.46, -9.15)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.4, 1.28, 0.38)
+mesh = SubResource("G27")
+
+[node name="Crown4" type="MeshInstance3D" parent="."]
+position = Vector3(0, 5.64, -9.15)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.4, 1.28, 0.38)
+mesh = SubResource("G27")
+
+[node name="Crown5" type="MeshInstance3D" parent="."]
+position = Vector3(0.35, 5.46, -9.15)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.4, 1.28, 0.38)
+mesh = SubResource("G27")
+
+[node name="Crown6" type="MeshInstance3D" parent="."]
+position = Vector3(0.7, 5.28, -9.15)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.4, 1.28, 0.38)
+mesh = SubResource("G27")
+
+[node name="Crown7" type="MeshInstance3D" parent="."]
+position = Vector3(1.05, 5.1, -9.15)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.4, 1.28, 0.38)
+mesh = SubResource("G27")
+
+[node name="Runner" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.025, 1.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(3.3, 0.028, 14)
+mesh = SubResource("G29")
+

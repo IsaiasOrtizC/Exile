@@ -1,0 +1,320 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StoneMat"]
+albedo_color = Color(0.19, 0.20, 0.205, 1)
+roughness = 0.94
+
+[sub_resource type="BoxMesh" id="Stone"]
+material = SubResource("StoneMat")
+
+[sub_resource type="StandardMaterial3D" id="BlockMat"]
+albedo_color = Color(0.23, 0.235, 0.23, 1)
+roughness = 0.94
+
+[sub_resource type="BoxMesh" id="Block"]
+material = SubResource("BlockMat")
+
+[sub_resource type="StandardMaterial3D" id="CopingMat"]
+albedo_color = Color(0.31, 0.32, 0.30, 1)
+roughness = 0.94
+
+[sub_resource type="BoxMesh" id="Coping"]
+material = SubResource("CopingMat")
+
+[node name="SideWalls" type="Node3D"]
+
+[node name="West" type="Node3D" parent="."]
+position = Vector3(-19.75, 0, 0)
+
+[node name="Wall" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 0.52, 1.6)
+scale = Vector3(0.8, 1.04, 20.4)
+mesh = SubResource("Stone")
+
+[node name="Coping0" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, -7.6)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing0" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, -7.6)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier0" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 0.72, -7.6)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap0" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.49, -7.6)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
+
+[node name="Coping1" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, -5.56)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing1" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, -5.56)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping2" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, -3.5199999999999996)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing2" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, -3.5199999999999996)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping3" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, -1.4799999999999995)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing3" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, -1.4799999999999995)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier3" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 0.72, -1.4799999999999995)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap3" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.49, -1.4799999999999995)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
+
+[node name="Coping4" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, 0.5600000000000005)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing4" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, 0.5600000000000005)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping5" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, 2.5999999999999996)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing5" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, 2.5999999999999996)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping6" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, 4.640000000000001)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing6" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, 4.640000000000001)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier6" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 0.72, 4.640000000000001)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap6" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.49, 4.640000000000001)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
+
+[node name="Coping7" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, 6.6800000000000015)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing7" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, 6.6800000000000015)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping8" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, 8.72)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing8" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, 8.72)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping9" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.12, 10.76)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing9" type="MeshInstance3D" parent="West"]
+position = Vector3(0.404, 0.56, 10.76)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier9" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 0.72, 10.76)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap9" type="MeshInstance3D" parent="West"]
+position = Vector3(0, 1.49, 10.76)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
+
+[node name="East" type="Node3D" parent="."]
+position = Vector3(19.75, 0, 0)
+
+[node name="Wall" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 0.52, 1.6)
+scale = Vector3(0.8, 1.04, 20.4)
+mesh = SubResource("Stone")
+
+[node name="Coping0" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, -7.6)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing0" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, -7.6)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier0" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 0.72, -7.6)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap0" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.49, -7.6)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
+
+[node name="Coping1" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, -5.56)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing1" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, -5.56)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping2" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, -3.5199999999999996)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing2" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, -3.5199999999999996)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping3" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, -1.4799999999999995)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing3" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, -1.4799999999999995)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier3" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 0.72, -1.4799999999999995)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap3" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.49, -1.4799999999999995)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
+
+[node name="Coping4" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, 0.5600000000000005)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing4" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, 0.5600000000000005)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping5" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, 2.5999999999999996)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing5" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, 2.5999999999999996)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping6" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, 4.640000000000001)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing6" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, 4.640000000000001)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier6" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 0.72, 4.640000000000001)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap6" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.49, 4.640000000000001)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
+
+[node name="Coping7" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, 6.6800000000000015)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing7" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, 6.6800000000000015)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping8" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, 8.72)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing8" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, 8.72)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Stone")
+
+[node name="Coping9" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.12, 10.76)
+scale = Vector3(0.94, 0.18, 1.99)
+mesh = SubResource("Coping")
+
+[node name="Facing9" type="MeshInstance3D" parent="East"]
+position = Vector3(-0.404, 0.56, 10.76)
+scale = Vector3(0.055, 0.54, 1.96)
+mesh = SubResource("Block")
+
+[node name="Pier9" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 0.72, 10.76)
+scale = Vector3(1.05, 1.44, 0.76)
+mesh = SubResource("Block")
+
+[node name="Cap9" type="MeshInstance3D" parent="East"]
+position = Vector3(0, 1.49, 10.76)
+scale = Vector3(1.18, 0.18, 0.86)
+mesh = SubResource("Coping")
