@@ -4,6 +4,7 @@ extends RefCounted
 # behind them, so pointing at an awning does not select the house beyond it.
 var surfaces: Array[Dictionary] = []
 var triangles := {}
+var hit_normal := Vector3.ZERO
 
 func collect(root: Node3D, side_wall := false) -> void:
 	for part: MeshInstance3D in root.find_children("*","MeshInstance3D",true,false):
@@ -17,12 +18,14 @@ func collect(root: Node3D, side_wall := false) -> void:
 			"inverse":part.global_transform.affine_inverse(), "bounds":part.global_transform*part.get_aabb(), "wall":wall})
 
 func hit_at(camera: Camera3D, pixel: Vector2) -> Vector3:
-	var origin := camera.project_ray_origin(pixel)
-	var ray := camera.project_ray_normal(pixel)
+	return hit_ray(camera.project_ray_origin(pixel),camera.project_ray_normal(pixel))
+
+func hit_ray(origin:Vector3,ray:Vector3) -> Vector3:
 	var ground_distance := -origin.y / ray.y
 	var end := origin + ray * ground_distance
 	var nearest := ground_distance
 	var anchor := Vector3.INF
+	hit_normal=Vector3.ZERO
 	for surface in surfaces:
 		var box: AABB = surface.bounds
 		if box.intersects_segment(origin,end) == null:
@@ -43,4 +46,6 @@ func hit_at(camera: Camera3D, pixel: Vector2) -> Vector3:
 			if distance < nearest:
 				nearest = distance
 				anchor = world if surface.wall else Vector3.INF
+				var normal: Vector3=(faces[i+1]-faces[i]).cross(faces[i+2]-faces[i])
+				hit_normal=(inv.basis.transposed()*normal).normalized() if surface.wall else Vector3.ZERO
 	return anchor

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://chbjq5bhp4prk"
 path.s3tc="res://.godot/imported/masonry_grain.png-d98571797ead8347bf5ec2a42c0b21ac.s3tc.ctex"
+path.etc2="res://.godot/imported/masonry_grain.png-d98571797ead8347bf5ec2a42c0b21ac.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://rooms/masonry_grain.png"
-dest_files=["res://.godot/imported/masonry_grain.png-d98571797ead8347bf5ec2a42c0b21ac.s3tc.ctex"]
+dest_files=["res://.godot/imported/masonry_grain.png-d98571797ead8347bf5ec2a42c0b21ac.s3tc.ctex", "res://.godot/imported/masonry_grain.png-d98571797ead8347bf5ec2a42c0b21ac.etc2.ctex"]
 
 [params]
 

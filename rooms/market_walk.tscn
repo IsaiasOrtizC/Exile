@@ -1,0 +1,92 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="oak"]
+albedo_color = Color(0.23,0.121,0.059,1)
+roughness = 0.87
+
+[sub_resource type="BoxMesh" id="plank"]
+size = Vector3(4.3,0.075,0.39)
+material = SubResource("oak")
+
+[node name="Pasarela" type="Node3D"]
+position = Vector3(0,0.055,2.3)
+
+[node name="Tabla1" type="MeshInstance3D" parent="."]
+position = Vector3(0.000,0,-3.990)
+mesh = SubResource("plank")
+
+[node name="Tabla2" type="MeshInstance3D" parent="."]
+position = Vector3(0.021,0,-3.570)
+mesh = SubResource("plank")
+
+[node name="Tabla3" type="MeshInstance3D" parent="."]
+position = Vector3(0.023,0,-3.150)
+mesh = SubResource("plank")
+
+[node name="Tabla4" type="MeshInstance3D" parent="."]
+position = Vector3(0.004,0,-2.730)
+mesh = SubResource("plank")
+
+[node name="Tabla5" type="MeshInstance3D" parent="."]
+position = Vector3(-0.019,0,-2.310)
+mesh = SubResource("plank")
+
+[node name="Tabla6" type="MeshInstance3D" parent="."]
+position = Vector3(-0.024,0,-1.890)
+mesh = SubResource("plank")
+
+[node name="Tabla7" type="MeshInstance3D" parent="."]
+position = Vector3(-0.007,0,-1.470)
+mesh = SubResource("plank")
+
+[node name="Tabla8" type="MeshInstance3D" parent="."]
+position = Vector3(0.016,0,-1.050)
+mesh = SubResource("plank")
+
+[node name="Tabla9" type="MeshInstance3D" parent="."]
+position = Vector3(0.025,0,-0.630)
+mesh = SubResource("plank")
+
+[node name="Tabla10" type="MeshInstance3D" parent="."]
+position = Vector3(0.010,0,-0.210)
+mesh = SubResource("plank")
+
+[node name="Tabla11" type="MeshInstance3D" parent="."]
+position = Vector3(-0.014,0,0.210)
+mesh = SubResource("plank")
+
+[node name="Tabla12" type="MeshInstance3D" parent="."]
+position = Vector3(-0.025,0,0.630)
+mesh = SubResource("plank")
+
+[node name="Tabla13" type="MeshInstance3D" parent="."]
+position = Vector3(-0.013,0,1.050)
+mesh = SubResource("plank")
+
+[node name="Tabla14" type="MeshInstance3D" parent="."]
+position = Vector3(0.011,0,1.470)
+mesh = SubResource("plank")
+
+[node name="Tabla15" type="MeshInstance3D" parent="."]
+position = Vector3(0.025,0,1.890)
+mesh = SubResource("plank")
+
+[node name="Tabla16" type="MeshInstance3D" parent="."]
+position = Vector3(0.016,0,2.310)
+mesh = SubResource("plank")
+
+[node name="Tabla17" type="MeshInstance3D" parent="."]
+position = Vector3(-0.007,0,2.730)
+mesh = SubResource("plank")
+
+[node name="Tabla18" type="MeshInstance3D" parent="."]
+position = Vector3(-0.024,0,3.150)
+mesh = SubResource("plank")
+
+[node name="Tabla19" type="MeshInstance3D" parent="."]
+position = Vector3(-0.019,0,3.570)
+mesh = SubResource("plank")
+
+[node name="Tabla20" type="MeshInstance3D" parent="."]
+position = Vector3(0.004,0,3.990)
+mesh = SubResource("plank")
